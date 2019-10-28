@@ -1,4 +1,6 @@
-(This content was contributed by Eupeptic)
+(This content was contributed by Eupeptic, with a few minor edits by Simon)
+
+# Plugin API Basics
 
 You need to write a new Raccoony plugin for that site.  The new plugin has to scrape the HTML for the new site, extract links and metadata from the HTML, and provide them to the rest of Raccoony in a standardized way.
 
@@ -20,7 +22,7 @@ In `index.ts`, look for the `export * from './yoyodyne';` lines, and add yours i
 
 In `manifest.json`, look for the list under "content_scripts" and "matches", with entries like `*://*.yoyodyne.com/*`, and add yours in.
 
-**Adding support for a new site - advice**
+# Writing the new plugin
 
 Definitely look at the existing plugins to get some ideas on how you can parse the HTML and what each member of `I.Media` should be.  Copying an existing plugin and hacking on it can save valuable time.   :)
 
@@ -100,7 +102,7 @@ so if you assume that the filenames are always `yoyodyne-%s.png`, where `%s` is 
 
 Some sites allow artists to group their submissions together - like multiple pages of a comic, or multiple images that all show the same character - so that every submission in that group will also have thumbnails or links to the other submissions in that group on the submission page.  However, "one off" submissions won't have those thumbnails or links on their submission pages.  You need to handle both cases.
 
-**Testing your new plugin - advice**
+# Testing your new plugin
 
 For initial testing, find a couple of pieces of artwork you like and don't mind seeing over and over, because you will. :)
 
@@ -112,6 +114,6 @@ Turn on the "download metadata file" in the Raccoony preferences, and slam that 
 
 I (Eupeptic) don't get paid for this, so I pretty much only test on the browser I use every day, which is desktop Firefox.  :)  As far as I know, none of my plugins have melted desktop Chrome or anybody's phone.  If you're feeling really spry, you can test on more of the supported platforms (desktop Firefox, desktop Chrome, mobile Firefox, mobile Chrome).
 
-**Long-term support**
+# Long-term support
 
 Don't be surprised if sites make changes to their pages over time that end up breaking your plugin.  *Usually* your plugin will work for a year or two before needing changes, but some sites change things around more often.  Sometimes a simple change will make the plugin work again.  If it looks like it will take more work than you are able to support, please let Simon-Tesla know.
