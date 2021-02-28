@@ -1,7 +1,5 @@
 # This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of late February 2021.
 
-## This is written for Raccoony 1.2.4.
-
 ## What Raccoony is and what it does
 
 Raccoony is a browser plugin for Firefox and Chrome.  It makes using certain art sites a little easier, by providing a way to easily open many submissions in new browser tabs, and a way to download artwork (images, music, stories, animations, etc) with consistent filenames in a consistent directory structure.
@@ -11,6 +9,8 @@ Raccoony is a browser plugin for Firefox and Chrome.  It makes using certain art
 Downloading can be useful when you see something you'd like to save for later.  Many art sites have a built-in download button, but this sometimes gives you a file with an inscrutable name, and it's up to you to organize the downloaded files so you can find them again later.  Raccoony's download button names the file in a standard way, including the artist name if available, and puts it in a directory for that site and that artist.
 
 (For many years, the built-in download button on one very large and well-known art site *didn't work correctly at all*, which was a big part of the motivation for Raccoony!)
+
+This manual describes the current version of Raccoony, which is 1.2.4.
 
 ## What Raccoony doesn't do
 
@@ -39,6 +39,8 @@ ___
 ___
 
 Edge has been based on Chromium (a version of Chrome) since version 79, released starting in January 2020.  Edge *should* be able to use the Chrome version of Raccoony, but this has not been tested.
+
+When you install Raccoony, your browser will probably ask you to approve the permissions that Raccoony requests.  You can find out more about this in [Browser permissions](#browser-permissions), below.
 
 The directions for installing Raccoony vary a bit depending on which browser you have.
 
@@ -98,7 +100,7 @@ Find the "Raccoony WebExtension" entry in the list of add-ons.  Click the "Remov
 
 ## First steps after installation
 
-To see what Raccoony can do, visit a site that Raccoony supports.  These include deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl.  Note that Raccoony won't operate on *every* page on these sites - just the pages that contain a gallery of artwork, or the pages for each individual piece of art.
+To see what Raccoony can do, visit a site that Raccoony supports.  These include deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl.  Note that Raccoony won't operate on *every* page on these sites - just the pages that contain a gallery of artwork, and the pages for each individual piece of art.
 
 For example, try the FurAffinity gallery page for Raccoony's author: https://www.furaffinity.net/gallery/timothyfrisby/
 
@@ -139,7 +141,7 @@ Raccoony will save the artwork you have downloaded in a subdirectory of your bro
 
 > Note: Because of restrictions imposed by Firefox and Chrome, Raccoony cannot save files anywhere outside of the browser's Downloads directory.  You can adjust *where* in the Downloads directory Raccoony saves files (see [Changing where Raccoony saves files, and how it names them](#changing-where-raccoony-saves-files-and-how-it-names-them), later), but it always has to save them somewhere in the Downloads directory.
 
-By default, Raccoony creates a directory in your Downloads directory called "raccoony".  It then creates directories from there for each supported site that you visit; you might see `Downloads/raccoony/furaffinity` and `Downloads/raccoony/weasyl` if you use those two sites.
+By default, Raccoony creates a directory in your Downloads directory called `raccoony`.  It then creates directories from there for each supported site that you visit; you might see `Downloads/raccoony/furaffinity` and `Downloads/raccoony/weasyl` if you use those two sites.
 
 In the directory for each site, Raccoony creates more directories for each artist that you've downloaded artwork from.  For example, `Downloads/raccoony/furaffinity/timothyfrisby`.  The directory for each artist will contain the individual artworks you have downloaded from them - the JPEG, PNG, GIF, mp3, or other type of file.
 
@@ -150,11 +152,11 @@ For example, downloading a file from TimothyFrisby on FurAffinity might get you 
 - Mac: `/Users/yourusername/Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 - Android: `Internal storage/Download/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 
-The first part of the filename will always be the "submission ID" that the art site uses for that artwork.  These numbers don't have any special meaning, other than that smaller numbers are usually older uploads to each site, and larger numbers are newer.  In the example, this is `40268215`.
+The first part of the filename will be the "submission ID" that the art site uses for that artwork.  These numbers don't have any special meaning, other than that smaller numbers are usually older uploads to each site, and larger numbers are newer.  In the example, this is `40268215`.
 
 The middle part of the filename usually depends on what the artist named the file before they uploaded it.  Sometimes this will be the title of the artwork; sometimes it will be something like `commission-for-cool-critter`; sometimes it will be just random numbers.  In the example, this is `_simontesla_nov2020_sketch`.
 
-The last part of the filename will always be `_by_artistname`.  In the example, this is `_by_timothyfrisby`.  Raccoony considers the "artist" to be whoever posted it to the art site; it doesn't know if (say) an image was drawn by the person who posted it, or drawn by someone else as a commission or gift.
+The last part of the filename will be `_by_artistname`.  In the example, this is `_by_timothyfrisby`.  Raccoony considers the "artist" to be whoever posted it to the art site; it doesn't know if (say) an image was drawn by the person who posted it, or drawn by someone else as a commission or gift.
 
 The filename extension indicates what type of file it is: JPEG, PNG, GIF, mp3, and so on.
 
@@ -170,35 +172,31 @@ FIXME: are there any other per-site special cases worth mentioning?
 
 ## Keyboard shortcuts
 
-Raccoony provides five keyboard shortcuts for the most common operations.  They are available in both desktop (Linux, Windows, Mac) and mobile (Android) browsers.
+Raccoony provides five keyboard shortcuts for the most common operations.
 
-|Key|Description|
-|---|---|
-|**t**|Open each artwork shown on this page in a new tab|
-|**d**|Download the artwork shown on this page (but *only if* it hasn't already been downloaded)|
-|**D**|Download the artwork shown on this page (*even if* it has already been downloaded)|
-|**f**|Open the OS file manager to the directory where Raccoony downloaded the artwork|
-|**o**|Shows the current artwork full-screen, if possible|
+|Key|Description|Notes|
+|---|---|---|
+|**t**|Open each artwork shown on this page in a new tab|Same as the "Open all in tabs" button.|
+|**d**|Download the artwork shown on this page (but *only if* it hasn't already been downloaded)|Same as the "Download" button.|
+|**D**|Download the artwork shown on this page (*even if* it has already been downloaded)|Forces re-download; see below.|
+|**f**|Open the OS file manager to the directory where Raccoony downloaded the artwork|Same as the "Open folder" button.|
+|**o**|Shows the current artwork full-screen, if possible|Same as the "Fullscreen" button.|
 
-**t** is the same as the "Open all in tabs" button.
-**d** is the same as the "Download" button.
 **D** forces Raccoony to re-download the artwork, even if he thinks he has already downloaded it.
-**f** is the same as the "Open folder" button; it will open your operating system's file manager to the directory where Raccoony saved the artwork.
-**o** is the same as the "Fullscreen" button.  It will work on regular images, but it won't do anything for music.  It may or may not show you the full-screen version of a video or animation.
 
-The keyboard shortcuts will not work if your cursor is in a text input box on the art site - for example, if you have started typing in a "comment" box.  If you click or touch somewhere else on the page, then the keyboard shortcuts will work again.
+**o** will work on regular images, but it won't do anything for music.  It may or may not show you the full-screen version of a video or animation.
+
+The keyboard shortcuts will not work if your cursor is in a text input box on the art site - for example, if you have started typing in a "comment" box on the site.  If you click or touch somewhere else on the page, then the keyboard shortcuts will work again.
 
 > Note: Raccoony does not keep track of downloads across browser sessions.  If you download an artwork with Raccoony, close your Web browser completely, open it back up, and visit the same artwork, Raccoony won't remember that you already downloaded it - the **f** keyboard shortcut won't do anything.
 
-## Types of files Raccoony can handle
+## Raccoony and Flash, music, and video artwork
 
-Raccoony can recognize and download nearly all of the common file types on art sites: regular JPEG, PNG, and GIF images; animated GIF and PNG images; mp3 and WAVE audio files; WebM and mp4 animations and movies; text, PDF, and Word (.doc and .docx) documents.
+If the raccoon-head icon appears on a submission page, then Raccoony knows how to download that artwork.
 
-FIXME: is this list complete?
+Support for Adobe Flash in Web browsers ended in early 2021, but many art sites still have Flash submissions available.  Raccoony can still download Flash submissions for you, but you'll have to use something other than your Web browser to view them.
 
-Support for Adobe Flash in Web browsers ended in early 2021, but many art sites still have Flash submissions available.  Raccoony can still download these for you as an .swf file, but you'll have to use something other than your Web browser to view them.
-
-Some art sites give artists the option to host music or video directly on the art site, *or* on a third-party site like SoundCloud or YouTube.  If the music or video is hosted directly on the art site, Raccoony can usually download it.  If the music or video is hosted on a third-party site, Raccoony may not be able to download it for you.  If the raccoon-head icon does not appear on a page, then Raccoony doesn't know how to download the artwork on that page.
+Some art sites give artists the option to host music or video directly on the art site, *or* on a third-party site like SoundCloud or YouTube.  If the music or video is hosted directly on the art site, Raccoony can usually download it.  If the music or video is hosted on a third-party site, Raccoony may not be able to download it.  If Raccoony doesn't know how to download a particular artwork, you won't see the raccoon-head icon on the submission page for that artwork.
 
 ## Changing how Raccoony opens new tabs
 
@@ -212,7 +210,7 @@ You can change this behavior in two ways:
 
 ### Opening all the new tabs at once
 
-Older versions of Raccoony used to open all the new tabs at once.  This was changed because asking a browser to open dozens of new tabs all at once often causes the browser to lag in responding to your input, and use a lot of CPU and RAM, at least temporarily; this is especially true on an older machine or one with low memory.  Spacing out the new tab creation allows the browser to "keep up" with what's happening, so it can continue to respond quickly to your input.
+Older versions of Raccoony used to open all the new tabs at once.  This was changed because asking a browser to open dozens of new tabs all at once often causes the browser to lag in responding to your input, and to use a lot of CPU and RAM, at least temporarily; this is especially true on an older machine or one with low memory.  Spacing out the new tab creation allows the browser to "keep up" with what's happening, so it can continue to respond quickly to your input.
 
 If you have a fast machine with lots of RAM, you might prefer to open all the tabs at once.  To do this, visit a supported site with Raccoony, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
 
@@ -226,9 +224,9 @@ If you would like to return to the default behavior, where Raccoony waits betwee
 
 ### Increasing the amount of time Raccoony waits between loading artworks
 
-Raccoony normally waits one second between loading each artwork.  You can increase this amount of time, if you want.  This might be useful if you have a slow data connection, or if your data connection is charged by peak bandwidth used (rather than total amount transferred), or if you just want to do something else for a few minutes while Raccoony opens tabs for you.
+Raccoony normally waits one second between loading each artwork.  You can increase this amount of time, if you want.  This might be useful if you have a slow data connection, and you don't want too many tabs trying to load at once.  It may also be useful if the art site thinks you are making requests too frequently and refuses to load some artwork.  It may also help if your data connection is charged by peak bandwidth used (rather than total amount transferred), or if you just want to do something else for a few minutes while Raccoony opens tabs for you.
 
-To do this, visit a supported site, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
+To increase the time between loading artworks, visit a supported site, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
 
 FIXME: screenshot-3 for gear icon, screenshot-3a for menu from gear icon
 
@@ -240,19 +238,19 @@ Remember that Raccoony will wait for this amount of time before it opens the *fi
 
 ## Downloading from any site with the context menu
 
-On desktop, Raccoony also adds an entry named `Download with Raccoony` to your browser's context menu - the one you get when you click the second mouse button.  This lets you download an image from *any* website, and have Raccoony sort it into a directory for you.  This function is not available on Android.
+On desktop, Raccoony also adds an entry named `Download with Raccoony` to your browser's context menu - the one you get when you click the second mouse button.  If your browser identifies a file as an image, audio, or video file, this entry lets you download an image from *any* website, and have Raccoony sort it into a directory for you.  This function is not available on Android.
 
 FIXME: screenshot-4, context menu
 
-You can button-2 click on any image, select `Download with Raccoony`, and Raccoony will download it for you.  The image will be saved in a directory named for the site you downloaded it from.  The file name will vary, depending on if it's on a site that Raccoony knows about or not.
+You can button-2 click on any image, audio, or video file, and if the `Download with Raccoony` option appears in the menu, selecting that option will tell Raccoony to download it.  The image will be saved in a directory named for the site you downloaded it from.  The file name will vary, depending on if it's on a site that Raccoony knows about or not.
 
 ### Sites that Raccoony knows about
 
-Raccoony will get the artist name, submission ID, original filename, etc from the site, and name the file just as it would if you had clicked or touched the "Download" button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
+Raccoony will get the artist name, submission ID, original filename, etc, from the site, and name the file just as it would if you had clicked or touched the "Download" button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 
 ### Sites that Raccoony doesn't know about
 
-Raccoony will get the site name and current time on your machine.  It will create a directory based on the site name, and put the time stamp in front of the filename from the site.  For example, if you downloaded a file named `trashpanda.jpg` from `example.com`, it might be saved as `Downloads/raccoony/example.com/2021-02-24t113842_trashpanda.jpg`.  The time stamp is in YYYY-MM-DDtHHMMSS format.
+Raccoony will create a directory based on the site name.  It will also get the current date and time on your machine, and add that to the front of the filename downloaded from the site.  For example, if you downloaded a file named `trashpanda.jpg` from `example.com`, it might be saved as `Downloads/raccoony/example.com/2021-02-24t113842_trashpanda.jpg`.  The time stamp is in YYYY-MM-DDtHHMMSS format.
 
 ## Changing where Raccoony saves files, and how it names them
 
@@ -285,7 +283,9 @@ If you don't want the initial `raccoony` directory, you could use this:
 which might make your Downloads directory look like this:
 
 `Downloads/furaffinity`
+
 `Downloads/e621`
+
 `Downloads/weasyl`
 
 If you wanted *all* the artwork from each site to show up in one directory for that site, regardless of who the artist is, you could use
@@ -328,13 +328,13 @@ To access the local settings, visit a gallery or artwork page on a supported art
 
 FIXME: screenshot
 
-Note that each setting has a check box marked "Global?".  When you first use Raccoony, this box is checked for every setting, which means the global settings get applied to every site.
+Note that each setting has a check box marked "Global?".  When you first use Raccoony, this box is checked for every setting, which means the global settings get applied to every art site.
 
 If you want to change a setting for only the art site you are currently viewing, you can clear the "Global?" check box, and set that setting to what you want.  Raccoony will used the changed setting for just that one art site, and the global setting for all the other art sites.
 
 If you decide that you don't want a special setting anymore for the art site you are currently viewing, you can check the "Global?" check box, and Raccoony will use the global setting again.
 
-**You must click or touch the "Save changes" button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to change anything, you can click or touch the "Cancel" button instead.
+**You must click or touch the "Save changes" button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to save the changes you made, you can click or touch the "Cancel" button instead.
 
 (One setting, "Tab loading order", appears in the local settings menu for each art site, but can only be set globally.  See 
 [Tab loading order](#tab-loading-order-global-only), below.)
@@ -353,7 +353,7 @@ Any changes you make to the global settings take effect immediately; you don't h
 
 You can also access the global settings through your browser's add-ons menu.  This varies a bit, depending on if you have Firefox or Chrome:
 
-Firefox on Linux, Windows, Mac and Android:
+#### Firefox on Linux, Windows, Mac and Android:
 
 Click on or touch the three-lines or three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on or touch it, to bring up the Firefox Add-ons Manager in a new tab.
 
@@ -361,9 +361,9 @@ Find "Raccoony WebExtension" entry in the list of extensions, and click on or to
 
 FIXME: screenshots
 
-Chrome on Linux, Windows, and Mac:
+#### Chrome on Linux, Windows, and Mac:
 
-FIXME, I don't have Chrome.
+FIXME: I don't have Chrome.
 
 ## Changing the other settings
 
@@ -383,8 +383,7 @@ Raccoony can almost always show a regular image in full-screen.  Some other artw
 
 ### Fullscreen scroll gesture enabled
 
-If this is on, Raccoony will show the full-screen version of an artwork when you scroll all the way to the top of its page.  On desktop, this happens when you use the mouse scroll wheel to scroll to the top of the page - using the scroll bar won't do it.
-(FIXME: this doesn't actually work for me on FF 68/Android 5) On Android, this happens when you swipe down to bring the top of the page into view.
+If this is on, Raccoony will show the full-screen version of an artwork when you scroll all the way to the top of its page.  On desktop, this happens when you use the mouse scroll wheel to scroll to the top of the page - using the scroll bar on the side of the window won't do it.
 
 ### Delay between tab loads
 
@@ -394,9 +393,11 @@ See [Changing how Raccoony opens new tabs](#changing-how-raccoony-opens-new-tabs
 
 This setting will appear in the local settings for each art site Raccoony supports, but you can't change it from there.  You can only change it from the global settings menu - see [Global settings](#global-settings), above.
 
-When you use the "open all in tabs" function, Raccoony normally loads the "oldest" artwork first.  Raccoony determines "oldest" either by the time the artwork was uploaded to the art site, or by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the "Reversed" box. 
+By default, this is set to "Date or submission ID".  When you use the "open all in tabs" function, Raccoony normally loads the "oldest" artwork on the page first.  Raccoony determines "oldest" by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the "Reversed" box.
 
 If you don't want Raccoony to sort the artworks by time at all, change the drop box to "Order on page".  Then, Raccoony will load artworks in exactly the order they show on the gallery page - usually the top left artwork will get loaded first.  You can also check the "Reversed" box to get artworks loaded in exactly the reverse order that they show on the gallery page - usually the bottom right artwork will get loaded first.
+
+Some art sites, like e621, don't have simple numeric submission IDs for each artwork.  For those sites, Raccoony always loads artworks in the order they appear on the page; there is no difference between the "Date or submission ID" setting and the "Order on page" setting.
 
 ### Open one tab at a time
 
@@ -418,13 +419,13 @@ If Raccoony knows about a site, and you download a file from the button-2 click 
 
 If this is on, Raccoony saves a text file with information about the artwork, in the same directory it saves the artwork.  The text file will have the same name as the artwork, with `.txt` appended.  For example, you might see `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg` (an image) and `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg.txt` (the related text file).
 
-The text file usually includes things like the title, description, author (if known), tags (if provided on the art site), URL the artwork was downloaded from, etc.  The information is presented in both human-readable text and as a JSON array.
+The text file includes things like the title, description, author (if known), tags (if provided on the art site), URL the artwork was downloaded from, etc.  The information is presented in both human-readable text and as a JSON array.
 
 ### Automatically download opened submissions
 
 If this is on, Raccoony will always download an artwork as soon as you open the page for it.  This happens whether you open the page with Raccoony's "open all in tabs" function, or open the page yourself by clicking on a link.  It is equal to using the "Download" button yourself on each artwork.
 
-### Advanced settings (only from the gobal settings menu)
+### Advanced settings (only from the global settings menu)
 
 You can clear the "Show Raccoony in right-click menu" if you don't want the "Download with Raccoony" option to appear in the button-2 click menu in your browser.  This is only useful on desktop browsers, because there is no button-2 click menu on Android.
 
@@ -448,6 +449,23 @@ The "Reset all settings" changes *all* of the global and local settings for Racc
 
 The "Cancel" button closes the additional menu; no settings are changed.
 
+## Browser permissions
+
+Raccoony has to request certain permissions from your browser in order to work.  When you install Raccoony, your browser will probably ask you to approve those permissions.
+
+#### Firefox
+
+|Permission|Why Raccoony asks for it|
+|---|---|
+|Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu "Download with Raccoony" to work.)|
+|Download files and read and modify the browser's download history.|Needed to download files, to check the download history to see if a file has already been downloaded, and to add the downloaded files to the download history.|
+
+#### Chrome
+
+|Permission|Why Raccoony asks for it|
+|---|---|
+|FIXME|I don't have Chrome.|
+
 ## Data protection
 Raccoony itself does not transmit any information about your use of it, or what files you download, to any third-party computers or services.
 
@@ -455,19 +473,17 @@ Raccoony does not identify itself to art sites; they cannot directly tell that y
 
 Raccoony does not set any cookies of its own on your machine.  If you have logged in to an art site, that site probably sets one or more cookies on your machine; Raccoony does not read, change, or delete these cookies.  You can clear or manage those cookies using the standard tools built in to Firefox and Chrome.  Some art sites may have settings on the site that allow you to control their use of cookies.
 
-Raccoony uses the "local storage" feature of Firefox or Chrome to remember the settings and options you have configured for Raccoony.  (FIXME: can you prohibit this and have Racoony run from defaults all the time?) (FIXME: is there any end-user way to clear this in FF or Chrome?  FF lets you clear it for *sites*, but not for *extensions*, I think.)  If you uninstall Raccoony, these settings and options will be removed from your browser local storage.
+Raccoony uses the "local storage" feature of Firefox or Chrome to remember the settings and options you have configured for Raccoony.  (FIXME: can you prohibit this and have Raccoony run from defaults all the time?) (FIXME: is there any end-user way to clear this in FF or Chrome?  FF lets you clear it for *sites*, but not for *extensions*, I think.)  If you uninstall Raccoony, these settings and options will be removed from your browser local storage.
 
-If you use Raccoony to open multiple artworks, each one you open will appear in the browsing history log in Firefox or Chrome.  (The same thing happens when you manually click on a link to an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
+If you use Raccoony to open multiple artworks, each one you open will appear in the "History" log in Firefox or Chrome.  (The same thing happens when you manually click on a link to an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
 
-If you use Raccoony to download artwork, it will create entries in the "Downloads" or "History" log of Firefox or Chrome.  (The same thing happens when you manually download artwork from an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
+If you use Raccoony to download artwork, it will create entries in the "Downloads" log of Firefox or Chrome.  (The same thing happens when you manually download artwork from an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
 
 Raccoony does not filter or block any artwork you may attempt to download.  It is your responsibility to determine if the artwork you download conforms with the laws of your country.
 
 If you install Raccoony from Github, Github (Microsoft) will log the fact that you downloaded it.
 
-If you install Raccoony from the Chrome Web Store, Chrome (Google) will log the fact that you downloaded it.
-
-FIXME: Simon: Can you get any stats about who / how often it gets downloaded from the Chrome store, or Github?  Can you get usage stats from Google or Mozilla?
+If you install Raccoony from the Chrome Web Store, Chrome (Google) will log the fact that you downloaded it.  The developer can access aggregated stats from the Chrome Web Store, such as the number of installations, the number of uninstallations, and the number of current users.  No personally-identifiable information is available in these stats.
 
 If you use Firefox, Mozilla (Firefox's developer) may collect data about what extensions you have installed, including Raccoony.  You can adjust this in the "Firefox Data Collection and Use" section of Firefox's "Privacy and Security" preferences.
 
@@ -478,9 +494,15 @@ Raccoony is developed in the United States.
 ___
 
 TODO:
+
 Content:
-Do we want to include any words about the browser permissions that are asked for?  Maybe that goes in the "data protection" section, if so.
-(Firefox permissions asked for: Access your data for all websites; Download files and read and modify the browser's download history.)
+
+It might be useful to list all of the available variables you can use in a filename template, along with what they do, and possibly a list of which sites support which variables (I believe there are a few that aren't supported by all sites).  Plus, what variables the right-click download supplies.
+
+The full-screen overlay does have a few interesting features, like scroll-to-zoom, double-click to zoom, in addition to the zoom +/- and close buttons. A brief mention of those might be nice.  (This is partly there, in the description of the Fullscreen button near the beginning, but it doesn't discuss all of these features.)
 
 General style:
+
 Try to be more consistent with "artwork" and "file"
+
+Decide whether to consistently anthropomorphize Raccoony or not.
