@@ -6,7 +6,7 @@
 
 Raccoony is a browser plugin for Firefox and Chrome.  It makes using certain art sites a little easier, by providing a way to easily open many submissions in new browser tabs, and a way to download artwork (images, music, stories, animations, etc) with consistent filenames in a consistent directory structure.
 
-"Open in tabs" can be useful when you are looking at the "new art by artists you watch" page, or a particular artist's gallery page, or your own "favorites" page on an art site.  Many art sites don't have an easy way to navigate back and forth between the individual submissions on these types of pages; Raccoony lets you open each of the submissions on its own page with a single click.
+"Open all in tabs" can be useful when you are looking at the "new art by artists you watch" page, or a particular artist's gallery page, or your own "favorites" page on an art site.  Many art sites don't have an easy way to navigate back and forth between the individual submissions on these types of pages; Raccoony lets you open each of the submissions on its own page with a single click.
 
 Downloading can be useful when you see something you'd like to save for later.  Many art sites have a built-in download button, but this sometimes gives you a file with an inscrutable name, and it's up to you to organize the downloaded files so you can find them again later.  Raccoony's download button names the file in a standard way, including the artist name if available, and puts it in a directory for that site and that artist.
 
@@ -14,65 +14,87 @@ Downloading can be useful when you see something you'd like to save for later.  
 
 ## What Raccoony doesn't do
 
-Raccoony does not work with Chrome on Android (the standard browser that nearly all Android phones and tablets have), Internet Explorer, Edge (original or Chrome-based), Safari, Opera, lynx, or w3m.  FIXME: is this list of unsupported browsers correct?
+Raccoony does not work with Chrome on Android (the standard browser that nearly all Android phones and tablets have), Internet Explorer, Edge Legacy (the non-Chromium-based version of Edge), Safari, Opera, lynx, w3m, or `telnet example.com 80`.
 
-Raccoony does not provide an automated way to download *all* the artwork from a particular artist's gallery.  There are other tools available that are better suited for this.  (FIXME: mention gallery-dl or equal?)
+Raccoony does not provide an automated way to download *all* the artwork from a particular artist's gallery.  There are tools available from other developers that are better suited for that, such as [gallery-dl](https://github.com/mikf/gallery-dl).
 
 ## How to install Raccoony
 
-Raccoony works with the following browsers:
+Raccoony *should* always work with the following browsers:
 
-- Firefox on Linux, Windows, or Mac
-- Chrome on Linux, Windows or Mac
+- Recent versions of Firefox on Linux, Windows, or Mac
+- Recent versions Chrome on Linux, Windows or Mac
+
+Raccoony is tested by the developer with the latest versions of Firefox and Chrome on Windows.  Parts of Raccoony are also tested by one of the contributors with a slightly older version of Firefox on Linux.
+
+Raccoony *may* work with the following browsers, but the developer makes no promises about support for them:
+
 - *Older* versions of Firefox on Android
+- Recent versions of Edge (Chromium-based) on Windows or Mac
 
-If you're using Firefox on Linux, Windows, or Mac, you need to use Firefox version 57 or greater.  That version came out in November 2017, so most people that use Firefox on Linux, Windows, or Mac are already running a compatible version.
+On Android, Raccoony only works in version 68 *or older*.  Versions 79 and newer of Firefox on Android, released starting in September 2020, only support a few extensions, and Raccoony isn't one of them.
 
-If you're using Chrome on Linux, Windows, or Mac, you need to use Chrome version 4 or greater.  That version came out in January 2010, so most people that use Chrome on Linux, Windows, or Mac are already running a compatible version.
+___
+**Important:** Firefox 68 (and older) on Android no longer receives security updates, so it may not be wise to install it just so you can use Raccoony.
+___
 
-(FIXME: the above is when Chrome started supporting extensions in general release.  I don't know if Raccoony depends on maybe a newer version of the Chrome API or similar, which would require a newer Chrome version.)
-
-If you're using Firefox on Android, you need to use Firefox version 68 *or older*.  Versions 79 and newer of Firefox on Android, released starting in September 2020, only support a few extensions, and Raccoony isn't one of them.
-
-> **Important:** Firefox 68 (and older) on Android no longer receives security updates, so it may not be wise to install it just so you can use Raccoony.
+Edge has been based on Chromium (a version of Chrome) since version 79, released starting in January 2020.  Edge *should* be able to use the Chrome version of Raccoony, but this has not been tested.
 
 The directions for installing Raccoony vary a bit depending on which browser you have.
 
-For Firefox on Linux, Windows, Mac, or Android:
+#### For Firefox on Linux, Windows, Mac, or Android:
 
 Visit the [official release page on Github](https://github.com/Simon-Tesla/RaccoonyWebEx/releases/latest).  You'll see a list of links under "Assets".  The link you want is the one ending in `.xpi`, such as `raccoony_webextension-1.2.4-an+fx.xpi`.  (This name will change slightly as newer versions of Raccoony are released.)
 
 Click on or touch that link.  Firefox will probably ask you if you want to allow github.com to install an add-on.  Say "continue to installation", "allow", "yes", or otherwise approve the installation.
 
-For Chrome on Linux, Windows, or Mac:
+#### For Chrome on Linux, Windows, or Mac:
 
 Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  FIXME: Click the "install" button on that page.
 
 ## How to update Raccoony
 
-For Firefox on Linux, Windows, Mac, or Android: Raccoony will not automatically update.  Visit [Raccoony's official website](https://raccoony.thornvalley.com/) for announcements about a new release.  Over the past few years, it's been anywhere from 6 to 14 months between releases.  Once a new release is available, visit the [official release page on Github](https://github.com/Simon-Tesla/RaccoonyWebEx/releases/latest) to install the new version.
+#### For Firefox on Linux, Windows, or Mac:
 
-For Chrome on Linux, Windows, or Mac: FIXME If a new version of Raccoony is available, Chrome will automatically update it (when you ask it to update your plugins|whenever it wants).
+If a new version of Raccoony is available, it will automatically update whenever you update your browser add-ons.
+
+Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
+
+Click the gear icon at the top right of the Add-ons Manager, and select "Check for Updates" from the menu that appears.  If a new version of Raccoony is available, it will automatically be downloaded and installed.
+
+#### For Firefox on Android:
+
+On Android: Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.  FIXME, what to do next.
+
+#### For Chrome on Linux, Windows, or Mac:
+
+If a new version of Raccoony is available, it will automatically update (FIXME: when you ask Chrome to update your plugins|whenever it wants).  FIXME: directions for doing an update on Chrome if required.
+
+If you just want to know if there's a new release and what's new about it, without updating anything in your browser, you can visit [Raccoony's official website](https://raccoony.thornvalley.com/) for announcements.  There is no set schedule for new releases, but over the past few years, it's been anywhere from 6 to 14 months between releases.
 
 ## How to uninstall Raccoony
 
 If you decide Raccoony isn't for you, you can uninstall it in the same way you would uninstall any other browser plugin.
 
-For Firefox on Linux, Windows, or Mac:
+#### For Firefox on Linux, Windows, or Mac:
 
 Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
 
 Find "Raccoony WebExtension" entry in the list of add-ons, and click on the three-dots button at the top right of that entry, to bring up a small menu.  Choose "Remove" from that menu; you will be asked to confirm.  Once you confirm the removal, Raccoony will be uninstalled.
 
-For Firefox on Android:
+#### For Firefox on Android:
 
 Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.
 
 Find "Raccoony WebExtension" entry in the list of add-ons, and touch it.  Touch the "Uninstall" button at the bottom of the screen, and Raccoony will be uninstalled.
 
-For Chrome on Linux, Windows, or Mac:
+#### For Chrome on Linux, Windows, or Mac:
 
-FIXME; I don't have Chrome.
+FIXME: written from documentation, needs checked with live software
+
+Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "More" item in that menu to bring up another menu, then click on the "More tools" item, then "Extensions".
+
+Find the "Raccoony WebExtension" entry in the list of add-ons.  Click the "Remove" button for that entry; you will be asked to confirm.  Once you confirm the removal, Raccoony will be uninstalled.
 
 ## First steps after installation
 
@@ -458,6 +480,7 @@ ___
 TODO:
 Content:
 Do we want to include any words about the browser permissions that are asked for?  Maybe that goes in the "data protection" section, if so.
+(Firefox permissions asked for: Access your data for all websites; Download files and read and modify the browser's download history.)
 
 General style:
 Try to be more consistent with "artwork" and "file"
