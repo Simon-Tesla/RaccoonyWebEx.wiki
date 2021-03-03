@@ -1,4 +1,4 @@
-# This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of late February 2021.
+# This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of early March 2021.
 
 ## What Raccoony is and what it does
 
@@ -106,9 +106,13 @@ To see what Raccoony can do, visit a site that Raccoony supports.  These include
 
 For example, try the FurAffinity gallery page for Raccoony's author: https://www.furaffinity.net/gallery/timothyfrisby/
 
-You should see a semi-transparent raccoon head at the bottom left corner of your browser window, like this:  FIXME screenshot-1
+You should see a semi-transparent raccoon head at the bottom left corner of your browser window, like this:
 
-Mouse over or touch his head, and he will offer a menu with a few buttons: FIXME screenshot-2
+![Raccoony icon on a gallery page](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-icon-gallery.png)
+
+Mouse over or touch his head, and he will offer a menu with two buttons:
+
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
 
 Go ahead and click or touch the "open all in tabs" button, and see what happens!
 
@@ -118,15 +122,27 @@ You should see some new tabs opening in your browser, at 1-second intervals.  Ea
 
 > Note: There currently isn't any way to cancel an "open all in tabs" operation, other than by closing your browser completely.  
 
-Pick one of the new tabs that was opened, and switch to it.  You should see the same semi-transparent raccoon head at the bottom left corner of your browser window.  Mouse over or touch his head, and he'll offer a slightly different menu: FIXME screenshot-3
+Pick one of the new tabs that was opened, and switch to it.  You should see the same semi-transparent raccoon head at the bottom left corner of your browser window, like this:
+
+![Raccoony icon on a submission page](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-icon-submission.png)
+
+Mouse over or touch his head, and he'll offer a slightly different menu:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
 
 Try clicking or touching the "Download" button.
 
-You should see your browser's normal "downloading a file" indicator light up briefly.  The "Download" button in the Raccoony menu will change to say "Downloaded", and another button, "Open folder", will appear to the right.
+You should see your browser's normal "downloading a file" indicator light up briefly.  The "Download" button in the Raccoony menu will change to say "Downloaded", and another button, "Open folder", will appear to the right, like this:
 
-Try clicking or touching the "Fullscreen" button.
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-downloaded-openfolder-fullscreen.png)
 
-You should see the artwork on that page displayed full-screen.  The top of the page will have a banner with the title of the artwork, zoom in and zoom out buttons, and an `X` to exit full-screen.  The "Fullscreen" button will also change to "Exit fullscreen".
+Pick another new tab, and switch to it.  Mouse over or touch the raccoon-head icon on that page, and then try clicking or touching the "Fullscreen" button:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
+
+You should see the artwork on that page displayed full-screen.  The top of the page will have a banner with the title of the artwork, zoom in and zoom out buttons, and an `X` to exit full-screen.  The "Fullscreen" button will also change to "Exit fullscreen", like this:
+
+![Raccoony icon on a submission page with exit fullscreen button](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-exitfull.png)
 
 (Fullscreen works with most regular images, but it won't do anything for music.  It may or may not show you the full-screen version of a video or animation.)
 
@@ -214,25 +230,45 @@ You can change this behavior in two ways:
 
 Older versions of Raccoony used to open all the new tabs at once.  This was changed because asking a browser to open dozens of new tabs all at once often causes the browser to lag in responding to your input, and to use a lot of CPU and RAM, at least temporarily; this is especially true on an older machine or one with low memory.  Spacing out the new tab creation allows the browser to "keep up" with what's happening, so it can continue to respond quickly to your input.
 
-If you have a fast machine with lots of RAM, you might prefer to open all the tabs at once.  To do this, visit a supported site with Raccoony, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
+If you have a fast machine with lots of RAM, you might prefer to open all the tabs at once.  To do this, visit a supported site, and navigate to a gallery page, or the page for an individual artwork.  Then, mouse over or touch the raccoon-head icon.
 
-FIXME: screenshot-3 for gear icon, screenshot-3a for menu from gear icon
+On a gallery page, it will look like this:
 
-Find the `Open one tab at a time` item, and click or touch the `Off` button next to it.  Then, click or touch the `Save changes` button at the bottom of the menu.
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
+
+On the page for an individual artwork, it will look like this:
+
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
+
+From that menu, click or touch the "gear" button at the right.  You will see a screen like this:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
+
+Find the `Open one tab at a time` item, clear the `Global?` checkbox if it is checked, and click or touch the `Off` button next to it.  Then, click or touch the `Save changes` button at the bottom of the menu.
 
 If Raccoony is set to open all tabs at once, and you switch to a new tab that Raccoony has opened but has not yet loaded, you will see the raccoon-head icon, and a timer counting down to when Raccoony will load the artwork into that tab.
 
-If you would like to return to the default behavior, where Raccoony waits between opening each new tab: click or touch the raccoon-head icon, click or touch the "gear" button, find the `Open one tab at a time` item, click or touch the `On` button next to it, then click or touch `Save changes`.
+If you would like to return to the default behavior, where Raccoony waits between opening each new tab: mouse over or touch the raccoon-head icon, click or touch the "gear" button, find the `Open one tab at a time` item, click or touch the `On` button next to it, then click or touch `Save changes`.
 
 ### Increasing the amount of time Raccoony waits between loading artworks
 
 Raccoony normally waits one second between loading each artwork.  You can increase this amount of time, if you want.  This might be useful if you have a slow data connection, and you don't want too many tabs trying to load at once.  It may also be useful if the art site thinks you are making requests too frequently and refuses to load some artwork.  It may also help if your data connection is charged by peak bandwidth used (rather than total amount transferred), or if you just want to do something else for a few minutes while Raccoony opens tabs for you.
 
-To increase the time between loading artworks, visit a supported site, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
+To increase the time between loading artworks, visit a supported site, and navigate to a gallery page, or the page for an individual artwork.  Then, mouse over or touch the raccoon-head icon.
 
-FIXME: screenshot-3 for gear icon, screenshot-3a for menu from gear icon
+On a gallery page, it will look like this:
 
-Find the `Delay between tab loads` setting, and either use the up and down buttons to set the number of seconds you want, or click in the box and type in the number of seconds you want.  Then, click or touch the `Save changes` button at the bottom of the menu.
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
+
+On the page for an individual artwork, it will look like this:
+
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
+
+From that menu, click or touch the "gear" button at the right.  You will see a screen like this:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
+
+Find the `Delay between tab loads` setting, and clear the `Global?` checkbox if it is checked.  Then, either use the up and down buttons to set the number of seconds you want, or click in the box and type in the number of seconds you want.  Then, click or touch the `Save changes` button at the bottom of the menu.
 
 Even if you set this setting to zero, Raccoony will use a minimum delay of 1 second.  This is to keep you from spamming the art sites with requests. Short request intervals are against the Acceptable Use Policy of some art sites.  Also, some art sites use services (like Cloudflare) to prevent denial-of-service attacks, and allowing Raccoony to request a few dozen pieces of art, all at the same time, would cause the service to deny you access to the entire art site for a while.
 
@@ -242,7 +278,7 @@ Remember that Raccoony will wait for this amount of time before it opens the *fi
 
 On Linux, Windows, and Mac, Raccoony also adds an entry named `Download with Raccoony` to your browser's context menu - the one you get when you click the second mouse button.  If your browser identifies a file as an image, audio, or video file, this entry lets you download an image from *any* website, and have Raccoony sort it into a directory for you.  This function is not available on Android.
 
-FIXME: screenshot-4, context menu
+![Raccoony entry in context menu](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/context-menu.png)
 
 You can button-2 click on any image, audio, or video file, and if the `Download with Raccoony` option appears in the menu, selecting that option will tell Raccoony to download it.  The image will be saved in a directory named for the site you downloaded it from.  The file name will vary, depending on if it's on a site that Raccoony knows about or not.
 
@@ -260,11 +296,21 @@ It is possible to change where in your Downloads directory Raccoony saves files,
 
 > Note: Because of restrictions imposed by Firefox and Chrome, Raccoony cannot save files anywhere outside of the Downloads directory.
 
-To do this, visit a supported site with Raccoony, and click or touch the raccoon-head icon.  From the menu that appears, click or touch the "gear" button at the right.  You will see a screen like this:
+To do this, visit a supported site, and navigate to a gallery page, or the page for an individual artwork.  Then, mouse over or touch the raccoon-head icon.
 
-FIXME: screenshot-3 for gear icon, screenshot-3a for menu from gear icon
+On a gallery page, it will look like this:
 
-Find the `Download path` item, and look at the box to the right.  By default, this box contains the following:
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
+
+On the page for an individual artwork, it will look like this:
+
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
+
+From that menu, click or touch the "gear" button at the right.  You will see a screen like this:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
+
+Find the `Download path` item and clear the `Global?` checkbox if it is checked.  Look at the box to the right.  By default, this box contains the following:
 
 `raccoony/{siteName}/{author}/{submissionId}_{filename}_by_{author}.{extension}`
 
@@ -328,30 +374,50 @@ Raccoony has two types of settings: local and global.  Local settings only apply
 
 ### Local settings
 
-To access the local settings, visit a gallery or artwork page on a supported art site, to get the raccoon-head icon.  Mouse over or touch the icon, and then click or touch the "gear" button.  You will get a screen like this:
+To access the local settings, visit a supported site.  Navigate to a gallery page, or the page for an individual artwork, and mouse over or touch the raccoon-head icon.
 
-FIXME: screenshot
+On a gallery page, it will look like this:
 
-Note that each setting has a check box marked "Global?".  When you first use Raccoony, this box is checked for every setting, which means the global settings get applied to every art site.
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
 
-If you want to change a setting for only the art site you are currently viewing, you can clear the "Global?" check box, and set that setting to what you want.  Raccoony will used the changed setting for just that one art site, and the global setting for all the other art sites.
+On the page for an individual artwork, it will look like this:
 
-If you decide that you don't want a special setting anymore for the art site you are currently viewing, you can check the "Global?" check box, and Raccoony will use the global setting again.
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
 
-**You must click or touch the "Save changes" button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to save the changes you made, you can click or touch the "Cancel" button instead.
+From that menu, click or touch the "gear" button at the right.  You will see a screen like this:
 
-(One setting, "Tab loading order", appears in the local settings menu for each art site, but can only be set globally.  See 
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
+
+Note that each setting has a check box marked `Global?`.  When you first use Raccoony, this box is checked for every setting, which means the global settings get applied to every art site.
+
+If you want to change a setting for only the art site you are currently viewing, you can clear the `Global?` check box, and set that setting to what you want.  Raccoony will used the changed setting for just that one art site, and the global setting for all the other art sites.
+
+If you decide that you don't want a special setting anymore for the art site you are currently viewing, you can check the `Global?` check box, and Raccoony will use the global setting again.
+
+**You must click or touch the `Save changes` button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to save the changes you made, you can click or touch the "Cancel" button instead.
+
+(One setting, `Tab loading order`, appears in the local settings menu for each art site, but can only be set globally.  See 
 [Tab loading order](#tab-loading-order-global-only), below.)
 
 ### Global settings
 
-To access the global settings, visit a gallery or artwork page on a supported art site, to get the raccoon-head icon.  Mouse over or touch the icon, and then click or touch the "gear" button.  You will get a menu like this:
+To access the global settings, visit a gallery or artwork page on a supported art site, to get the raccoon-head icon.  Mouse over or touch the raccoon-head icon.
 
-FIXME: screenshot
+On a gallery page, it will look like this:
 
-Click the "Global settings" button at the bottom of this menu.  You will get a new tab in your browser with the global settings:
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
 
-FIXME: screenshot
+On the page for an individual artwork, it will look like this:
+
+![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
+
+From that menu, click or touch the "gear" button at the right.  You will see a screen like this:
+
+![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
+
+Click the "Global settings" button at the bottom of that menu.  You will get a new tab in your browser with the global settings:
+
+![Raccoony global settings menu](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/global-settings.png)
 
 Any changes you make to the global settings take effect immediately; you don't have to click a "save" or "apply" button to make them take effect.
 
@@ -397,11 +463,11 @@ See [Changing how Raccoony opens new tabs](#changing-how-raccoony-opens-new-tabs
 
 This setting will appear in the local settings for each art site Raccoony supports, but you can't change it from there.  You can only change it from the global settings menu - see [Global settings](#global-settings), above.
 
-By default, this is set to "Date or submission ID".  When you use the "open all in tabs" function, Raccoony normally loads the "oldest" artwork on the page first.  Raccoony determines "oldest" by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the "Reversed" box.
+By default, this is set to `Date or submission ID`.  When you use the "open all in tabs" function, Raccoony normally loads the "oldest" artwork on the page first.  Raccoony determines "oldest" by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the `Reversed` box.
 
-If you don't want Raccoony to sort the artworks by time at all, change the drop box to "Order on page".  Then, Raccoony will load artworks in exactly the order they show on the gallery page - usually the top left artwork will get loaded first.  You can also check the "Reversed" box to get artworks loaded in exactly the reverse order that they show on the gallery page - usually the bottom right artwork will get loaded first.
+If you don't want Raccoony to sort the artworks by time at all, change the drop box to `Order on page`.  Then, Raccoony will load artworks in exactly the order they show on the gallery page - usually the top left artwork will get loaded first.  You can also check the `Reversed` box to get artworks loaded in exactly the reverse order that they show on the gallery page - usually the bottom right artwork will get loaded first.
 
-Some art sites, like e621, don't have simple numeric submission IDs for each artwork.  For those sites, Raccoony always loads artworks in the order they appear on the page; there is no difference between the "Date or submission ID" setting and the "Order on page" setting.
+Some art sites, like e621, don't have simple numeric submission IDs for each artwork.  For those sites, Raccoony always loads artworks in the order they appear on the page; there is no difference between the `Date or submission ID` setting and the `Order on page` setting.
 
 ### Open one tab at a time
 
@@ -413,15 +479,15 @@ See [Changing where Raccoony saves files, and how it names them](#changing-where
 
 ### Right-click menu download path
 
-This is similar to "Download path", but it only applies when you download a file from the button-2 click menu, from a site that Raccoony doesn't otherwise know about.  By default, Raccoony saves the file in a directory named for that site, with the current time on your machine prepended to the file name.  
+This is similar to `Download path`, but it only applies when you download a file from the button-2 click menu, from a site that Raccoony doesn't otherwise know about.  By default, Raccoony saves the file in a directory named for that site, with the current time on your machine prepended to the file name.  
 
 There are several expressions you can use in this setting.  Click or touch the `Show help` button underneath the setting for a list.  (FIXME: is this next bit true?) Note that as of version 1.2.4, not all of the expressions listed here will work; Raccoony might not know what the submission ID is, or who the author is, when you download a file from the button-2 click menu.
 
-If Raccoony knows about a site, and you download a file from the button-2 click menu, it will use the format for that site in "Download path".
+If Raccoony knows about a site, and you download a file from the button-2 click menu, it will use the format for that site in `Download path`.
 
 ### Save metadata file
 
-If this is on, Raccoony saves a text file with information about the artwork, in the same directory it saves the artwork.  The text file will have the same name as the artwork, with `.txt` appended.  For example, you might see `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg` (the image) and `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg.txt` (the related text file).
+If this is on, Raccoony saves a text file with information about the artwork, in the same directory it saves the artwork.  The text file will have the same name as the artwork, with `.txt` appended.  For example, if you download an image, you might see `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg` (the image) and `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg.txt` (the related text file).
 
 The text file includes things like the title, description, author (if known), tags (if provided on the art site), URL the artwork was downloaded from, etc.  The information is presented in both human-readable text and as a JSON array.
 
@@ -431,27 +497,27 @@ If this is on, Raccoony will always download an artwork as soon as you open the 
 
 ### Advanced settings (only from the global settings menu)
 
-You can clear the "Show Raccoony in right-click menu" if you don't want the "Download with Raccoony" option to appear in the button-2 click menu in your browser.  This is only useful on desktop browsers, because there is no button-2 click menu on Android.
+You can clear the `Show Raccoony in right-click menu` check box if you don't want the `Download with Raccoony` option to appear in the button-2 click menu in your browser.  This is only useful on Linux, Windows, and Mac, because there is no button-2 click menu on Android.
 
-The "Export settings" button writes all of Raccoony's current settings to a JSON file.
+The `Export settings` button writes all of Raccoony's current settings to a JSON file.
 
-The "Import settings" button reads all of Raccoony's settings from a JSON file.  The file should have been previously produced by the "Export settings" button in Raccoony.
+The `Import settings` button reads all of Raccoony's settings from a JSON file.  The file should have been previously produced by the `Export settings` button in Raccoony.
 
-The export/import feature might be useful if you have configured Raccoony the way you like on one machine, and you want to apply all of those same settings on another machine.  Click or touch "Export settings", save the file, copy that file to your other machine, and then use "Import settings" in Raccoony on the other machine.
+The export/import feature might be useful if you have configured Raccoony the way you like on one machine, and you want to apply all of those same settings on another machine.  Click or touch `Export settings`, save the file, copy that file to your other machine, and then use `Import settings` in Raccoony on the other machine.
 
-FIXME: reset screenshot
-
-The "Reset settings" button allows you to reset some or all of Raccoony's settings to the default settings it starts out with.
+The `Reset settings` button allows you to reset some or all of Raccoony's settings to the default settings it starts out with.
 
 > Note: Resetting settings cannot be undone!
 
-When you click "Reset settings", you get an additional menu with three more buttons:
+When you click `Reset settings`, you get an additional menu with three more buttons:
 
-The "Reset global settings" button changes the global settings for Raccoony back to their defaults, but leaves any per-site settings as they are.  The additional menu will automatically close after this button is used.
+![Raccoony global settings menu with reset buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/global-settings-reset.png)
 
-The "Reset all settings" changes *all* of the global and local settings for Raccoony back to their defaults.  The additional menu will automatically close after this button is used.
+The `Reset global settings` button changes the global settings for Raccoony back to their defaults, but leaves any per-site settings as they are.  The additional menu will automatically close after this button is used.
 
-The "Cancel" button closes the additional menu; no settings are changed.
+The `Reset all settings` changes *all* of the global and local settings for Raccoony back to their defaults.  The additional menu will automatically close after this button is used.
+
+The `Cancel` button closes the additional menu; no settings are reset or changed.
 
 ## Browser permissions
 
@@ -504,6 +570,10 @@ Content:
 It might be useful to list all of the available variables you can use in a filename template, along with what they do, and possibly a list of which sites support which variables (I believe there are a few that aren't supported by all sites).  Plus, what variables the right-click download supplies.
 
 The full-screen overlay does have a few interesting features, like scroll-to-zoom, double-click to zoom, in addition to the zoom +/- and close buttons. A brief mention of those might be nice.  (This is partly there, in the description of the Fullscreen button near the beginning, but it doesn't discuss all of these features.)
+
+Make and add any remaining screenshots needed.
+
+Improve Chrome information.
 
 General style:
 
