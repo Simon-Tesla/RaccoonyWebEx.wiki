@@ -10,7 +10,9 @@ Downloading can be useful when you see something you'd like to save for later.  
 
 (For many years, the built-in download button on one very large and well-known art site *didn't work correctly at all*, which was a big part of the motivation for Raccoony!)
 
-This manual describes the current version of Raccoony, which is 1.2.4.
+Raccoony currently supports deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl.
+
+This manual describes the current version of Raccoony, which is 1.2.4 as of January 2021.
 
 ## What Raccoony doesn't do
 
@@ -56,9 +58,11 @@ Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/websto
 
 ## How to update Raccoony
 
-#### For Firefox on Linux, Windows, or Mac:
+If a new version of Raccoony is available, it will automatically update whenever you update your browser add-ons, in both Firefox and Chrome.
 
-If a new version of Raccoony is available, it will automatically update whenever you update your browser add-ons.
+If you just want to know if there's a new release and what's new about it, without updating anything in your browser, you can visit [Raccoony's official website](https://raccoony.thornvalley.com/) for announcements.  There is no set schedule for new releases, but over the past few years, it has been anywhere from 6 to 14 months between releases.
+
+#### For Firefox on Linux, Windows, or Mac:
 
 Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
 
@@ -66,13 +70,11 @@ Click the gear icon at the top right of the Add-ons Manager, and select "Check f
 
 #### For Firefox on Android:
 
-On Android: Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.  FIXME, what to do next.
+Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.  FIXME, what to do next.
 
 #### For Chrome on Linux, Windows, or Mac:
 
 If a new version of Raccoony is available, it will automatically update (FIXME: when you ask Chrome to update your plugins|whenever it wants).  FIXME: directions for doing an update on Chrome if required.
-
-If you just want to know if there's a new release and what's new about it, without updating anything in your browser, you can visit [Raccoony's official website](https://raccoony.thornvalley.com/) for announcements.  There is no set schedule for new releases, but over the past few years, it's been anywhere from 6 to 14 months between releases.
 
 ## How to uninstall Raccoony
 
@@ -200,7 +202,7 @@ Some art sites give artists the option to host music or video directly on the ar
 
 ## Changing how Raccoony opens new tabs
 
-When you click or touch the "Open all in tabs" button, Raccoony waits one second before opening a new tab for the first artwork and loading the artwork into that tab.  It then waits one second before opening and loading the second tab, one second before opening and loading the third tab, and so on.
+When you click or touch the "Open all in tabs" button, Raccoony opens the first new tab right away, and starts loading the artwork into that new tab.  He then waits one second before opening and loading the second tab, one second before opening and loading the third tab, and so on.
 
 You can change this behavior in two ways:
 
@@ -238,7 +240,7 @@ Remember that Raccoony will wait for this amount of time before it opens the *fi
 
 ## Downloading from any site with the context menu
 
-On desktop, Raccoony also adds an entry named `Download with Raccoony` to your browser's context menu - the one you get when you click the second mouse button.  If your browser identifies a file as an image, audio, or video file, this entry lets you download an image from *any* website, and have Raccoony sort it into a directory for you.  This function is not available on Android.
+On Linux, Windows, and Mac, Raccoony also adds an entry named `Download with Raccoony` to your browser's context menu - the one you get when you click the second mouse button.  If your browser identifies a file as an image, audio, or video file, this entry lets you download an image from *any* website, and have Raccoony sort it into a directory for you.  This function is not available on Android.
 
 FIXME: screenshot-4, context menu
 
@@ -313,6 +315,8 @@ If you want the author first, and don't care about the submission ID, you could 
 which gives you a filename like:
 
 `timothyfrisby_simontesla_nov2020_sketch.jpg`
+
+> Note: This particular example depends on the artist always using a unique file name for every artwork they upload.  If the artist doesn't do this, it's *possible* that downloading a newer artwork will overwrite an older one that you already downloaded.  To avoid this, put the submission ID or the date and time the file was downloaded in this setting.
 
 There are several expressions you can use in this setting.  You can include the date and time the file was downloaded in the filename, the title the artist gave it (if available), the broad type of file Raccoony thinks it is (like image, text, video, etc), and other things.  Click or touch the `Show help` button underneath the setting for a list.
 
@@ -417,7 +421,7 @@ If Raccoony knows about a site, and you download a file from the button-2 click 
 
 ### Save metadata file
 
-If this is on, Raccoony saves a text file with information about the artwork, in the same directory it saves the artwork.  The text file will have the same name as the artwork, with `.txt` appended.  For example, you might see `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg` (an image) and `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg.txt` (the related text file).
+If this is on, Raccoony saves a text file with information about the artwork, in the same directory it saves the artwork.  The text file will have the same name as the artwork, with `.txt` appended.  For example, you might see `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg` (the image) and `40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg.txt` (the related text file).
 
 The text file includes things like the title, description, author (if known), tags (if provided on the art site), URL the artwork was downloaded from, etc.  The information is presented in both human-readable text and as a JSON array.
 
@@ -483,7 +487,7 @@ Raccoony does not filter or block any artwork you may attempt to download.  It i
 
 If you install Raccoony from Github, Github (Microsoft) will log the fact that you downloaded it.
 
-If you install Raccoony from the Chrome Web Store, Chrome (Google) will log the fact that you downloaded it.  The developer can access aggregated stats from the Chrome Web Store, such as the number of installations, the number of uninstallations, and the number of current users.  No personally-identifiable information is available in these stats.
+If you install Raccoony from the Chrome Web Store, Chrome (Google) will log the fact that you downloaded it.  The developer can access aggregated statistics from the Chrome Web Store, such as the number of installations, the number of uninstallations, and the number of current users.  No personally-identifiable information is available in these statistics.
 
 If you use Firefox, Mozilla (Firefox's developer) may collect data about what extensions you have installed, including Raccoony.  You can adjust this in the "Firefox Data Collection and Use" section of Firefox's "Privacy and Security" preferences.
 
