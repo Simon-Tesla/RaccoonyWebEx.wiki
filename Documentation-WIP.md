@@ -38,7 +38,7 @@ On Android, Raccoony only works in version 68 *or older*.  Versions 79 and newer
 ___
 **Important:** Firefox 68 (and older) on Android no longer receives security updates, so it may not be wise to install it just so you can use Raccoony.
 ___
-Edge has been based on Chromium (a version of Chrome) since version 79, released starting in January 2020.  Edge *should* be able to use the Chrome version of Raccoony, but this has not been tested.
+Edge has been based on Chromium (a version of Chrome) since version 79, released starting in January 2020.  Edge can use the Chrome version of Raccoony, but this has only been minimally tested.
 
 When you install Raccoony, your browser will probably ask you to approve the permissions that Raccoony requests.  You can find out more about this in [Browser permissions](#browser-permissions), below.
 
@@ -52,7 +52,13 @@ Click on or touch that link.  Firefox will probably ask you if you want to allow
 
 #### For Chrome on Linux, Windows, or Mac:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Add to Chrome" button at the top of that page.  Chrome will probably ask you to confirm that you want to install Raccoony; click the "Add extension" button.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Add to Chrome" button at the top of that page.  Chrome will ask you to confirm that you want to install Raccoony; click the "Add extension" button.
+
+#### For Edge on Linux, Windows, or Mac:
+
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  If you haven't installed anything from the Chrome Web Store on Edge yet, Edge will display a bar at the top of the screen with an "Allow extensions from other stores" button.  Click that button, then click the "Add to Chrome" button at the top of Raccoony's page.  Edge will ask you to confirm that you want to install Raccoony; click the "Add extension" button.
+
+The developer makes no promises about supporting Raccoony on Edge.  If you have trouble using Raccoony on Edge, try using Raccoony on Firefox or Chrome.
 
 ## How to update Raccoony
 
