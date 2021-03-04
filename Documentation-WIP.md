@@ -110,6 +110,20 @@ Second way:
 
 Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Remove from Chrome" button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
 
+#### For Edge on Linux, Windows, or Mac:
+
+There are two ways to do this; either one will work.  Either way works if you are connected to the Internet; the first way will also work if you don't currently have an Internet connection.
+
+First way:
+
+Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "Extensions" item in that menu.  You will see a list of extensions that are installed in Edge.
+
+Find the "Raccoony WebExtension" entry in the list of extensions.  Click the "Remove" link in that entry; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+
+Second way:
+
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Remove from Chrome" button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+
 ## First steps after installation
 
 To see what Raccoony can do, visit a site that Raccoony supports.  These include deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl.  Note that Raccoony won't operate on *every* page on these sites - just the pages that contain a gallery of artwork, and the pages for each individual piece of art.
