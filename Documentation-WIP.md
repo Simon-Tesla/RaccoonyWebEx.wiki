@@ -35,11 +35,9 @@ Raccoony *may* work with the following browsers, but the developer makes no prom
 - Recent versions of Edge (Chromium-based) on Windows or Mac
 
 On Android, Raccoony only works in version 68 *or older*.  Versions 79 and newer of Firefox on Android, released starting in September 2020, only support a few extensions, and Raccoony isn't one of them.
-
 ___
 **Important:** Firefox 68 (and older) on Android no longer receives security updates, so it may not be wise to install it just so you can use Raccoony.
 ___
-
 Edge has been based on Chromium (a version of Chrome) since version 79, released starting in January 2020.  Edge *should* be able to use the Chrome version of Raccoony, but this has not been tested.
 
 When you install Raccoony, your browser will probably ask you to approve the permissions that Raccoony requests.  You can find out more about this in [Browser permissions](#browser-permissions), below.
@@ -54,7 +52,7 @@ Click on or touch that link.  Firefox will probably ask you if you want to allow
 
 #### For Chrome on Linux, Windows, or Mac:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  FIXME: Click the "install" button on that page.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Add to Chrome" button at the top of that page.  Chrome will probably ask you to confirm that you want to install Raccoony; click the "Add extension" button.
 
 ## How to update Raccoony
 
@@ -74,7 +72,7 @@ Touch the three-dots button at the top right of the browser window; this will op
 
 #### For Chrome on Linux, Windows, or Mac:
 
-If a new version of Raccoony is available, it will automatically update (FIXME: when you ask Chrome to update your plugins|whenever it wants).  FIXME: directions for doing an update on Chrome if required.
+If a new version of Raccoony is available, it will automatically update (FIXME: when you ask Chrome to update your plugins|whenever Chrome wants).  (FIXME: directions for doing an update on Chrome if required.  On chrome://extensions , the "developer mode" switch at the top right gives you an "update" button in a toolbar at the top; the fact that it's hidden by default makes me think it automatically updates.)
 
 ## How to uninstall Raccoony
 
@@ -94,11 +92,17 @@ Find "Raccoony WebExtension" entry in the list of add-ons, and touch it.  Touch 
 
 #### For Chrome on Linux, Windows, or Mac:
 
-FIXME: written from documentation, needs checked with live software
+There are two ways to do this; either one will work.  Either way works if you are connected to the Internet; the first way will also work if you don't currently have an Internet connection.
 
-Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "More" item in that menu to bring up another menu, then click on the "More tools" item, then "Extensions".
+First way:
 
-Find the "Raccoony WebExtension" entry in the list of add-ons.  Click the "Remove" button for that entry; you will be asked to confirm.  Once you confirm the removal, Raccoony will be uninstalled.
+Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "More tools..." item in that menu to bring up another menu, then click on the "Extensions" item in that menu.  You will see a list of extensions that are installed in Chrome.
+
+Find the "Raccoony WebExtension" entry in the list of extensions.  Click the "Remove" button for that entry; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+
+Second way:
+
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Remove from Chrome" button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
 
 ## First steps after installation
 
@@ -429,11 +433,9 @@ Click on or touch the three-lines or three-dots button at the top right of the b
 
 Find "Raccoony WebExtension" entry in the list of extensions, and click on or touch it.  Click on or touch the "Preferences" link just under the title, to access the global settings.
 
-FIXME: screenshots
-
 #### Chrome on Linux, Windows, and Mac:
 
-FIXME: I don't have Chrome.
+Click on the "puzzle piece" icon at the top right of the browser window; this will show a list of extensions you have installed.  Find "Raccoony WebExtension" in that list, and then click on the three-dots icon to the right of "Raccoony WebExtension"; this will give you a small additional menu.  From that menu, select "Options" to access the global settings.
 
 ## Changing the other settings
 
@@ -528,13 +530,14 @@ Raccoony has to request certain permissions from your browser in order to work. 
 |Permission|Why Raccoony asks for it|
 |---|---|
 |Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu "Download with Raccoony" to work.)|
-|Download files and read and modify the browser's download history.|Needed to download files, to check the download history to see if a file has already been downloaded, and to add the downloaded files to the download history.|
+|Download files and read and modify the browser's download history|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
 
 #### Chrome
 
 |Permission|Why Raccoony asks for it|
 |---|---|
-|FIXME|I don't have Chrome.|
+|Read and change all your data on the websites you visit|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu "Download with Raccoony" to work.)|
+|Manage your downloads|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
 
 ## Data protection
 Raccoony itself does not transmit any information about your use of it, or what files you download, to any third-party computers or services.
@@ -543,7 +546,7 @@ Raccoony does not identify itself to art sites; they cannot directly tell that y
 
 Raccoony does not set any cookies of its own on your machine.  If you have logged in to an art site, that site probably sets one or more cookies on your machine; Raccoony does not read, change, or delete these cookies.  You can clear or manage those cookies using the standard tools built in to Firefox and Chrome.  Some art sites may have settings on the site that allow you to control their use of cookies.
 
-Raccoony uses the "local storage" feature of Firefox or Chrome to remember the settings and options you have configured for Raccoony.  (FIXME: can you prohibit this and have Raccoony run from defaults all the time?) (FIXME: is there any end-user way to clear this in FF or Chrome?  FF lets you clear it for *sites*, but not for *extensions*, I think.)  If you uninstall Raccoony, these settings and options will be removed from your browser local storage.
+Raccoony uses the "local storage" feature of Firefox or Chrome to remember the settings and options you have configured for Raccoony.  (FIXME: can you prohibit this and have Raccoony run from defaults all the time?) (FIXME: is there any end-user way to clear this in FF or Chrome?  FF lets you clear it for *sites*, but not for *extensions*, I think.)  (FIXME: is this true? If you uninstall Raccoony, these settings and options will be removed from your browser local storage.)
 
 If you use Raccoony to open multiple artworks, each one you open will appear in the "History" log in Firefox or Chrome.  (The same thing happens when you manually click on a link to an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
 
@@ -557,7 +560,7 @@ If you install Raccoony from the Chrome Web Store, Chrome (Google) will log the 
 
 If you use Firefox, Mozilla (Firefox's developer) may collect data about what extensions you have installed, including Raccoony.  You can adjust this in the "Firefox Data Collection and Use" section of Firefox's "Privacy and Security" preferences.
 
-If you use Chrome, ~~Sundar Pichai already has your complete DNA sequence on file.  :D~~ Google (Chrome's developer) may collect data about what extensions you have installed, including Raccoony.  FIXME: describe the knob in Chrome to turn this down.
+If you use Chrome, ~~Sundar Pichai already has your complete DNA sequence on file.  :D~~ Google (Chrome's developer) may collect data about what extensions you have installed, including Raccoony.
 
 Raccoony is developed in the United States.
 
@@ -572,8 +575,6 @@ It might be useful to list all of the available variables you can use in a filen
 The full-screen overlay does have a few interesting features, like scroll-to-zoom, double-click to zoom, in addition to the zoom +/- and close buttons. A brief mention of those might be nice.  (This is partly there, in the description of the Fullscreen button near the beginning, but it doesn't discuss all of these features.)
 
 Make and add any remaining screenshots needed.
-
-Improve Chrome information.
 
 General style:
 
