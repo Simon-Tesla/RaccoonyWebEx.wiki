@@ -52,11 +52,11 @@ Click on or touch that link.  Firefox will probably ask you if you want to allow
 
 #### For Chrome on Linux, Windows, or Mac:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Add to Chrome" button at the top of that page.  Chrome will ask you to confirm that you want to install Raccoony; click the "Add extension" button.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the `Add to Chrome` button at the top of that page.  Chrome will ask you to confirm that you want to install Raccoony; click the `Add extension` button.
 
 #### For Edge on Linux, Windows, or Mac:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  If you haven't installed anything from the Chrome Web Store on Edge yet, Edge will display a bar at the top of the screen with an "Allow extensions from other stores" button.  Click that button, then click the "Add to Chrome" button at the top of Raccoony's page.  Edge will ask you to confirm that you want to install Raccoony; click the "Add extension" button.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  If you haven't installed anything from the Chrome Web Store on Edge yet, Edge will display a bar at the top of the screen with an `Allow extensions from other stores` button.  Click that button, then click the `Add to Chrome` button at the top of Raccoony's page.  Edge will ask you to confirm that you want to install Raccoony; click the `Add extension` button.
 
 The developer makes no promises about supporting Raccoony on Edge.  If you have trouble using Raccoony on Edge, try using Raccoony on Firefox or Chrome.
 
@@ -68,9 +68,9 @@ If you just want to know if there's a new release and what's new about it, witho
 
 #### For Firefox on Linux, Windows, or Mac:
 
-Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
+Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the `Add-ons` item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
 
-Click the gear icon at the top right of the Add-ons Manager, and select "Check for Updates" from the menu that appears.  If a new version of Raccoony is available, it will automatically be downloaded and installed.
+Click the gear icon at the top right of the Add-ons Manager, and select `Check for Updates` from the menu that appears.  If a new version of Raccoony is available, it will automatically be downloaded and installed.
 
 #### For Firefox on Android:
 
@@ -86,15 +86,15 @@ If you decide Raccoony isn't for you, you can uninstall him in the same way you 
 
 #### For Firefox on Linux, Windows, or Mac:
 
-Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
+Click on the three-lines button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the `Add-ons` item in that menu, and click on it, to bring up the Firefox Add-ons Manager in a new tab.
 
-Find "Raccoony WebExtension" entry in the list of add-ons, and click on the three-dots button at the top right of that entry, to bring up a small menu.  Choose "Remove" from that menu; you will be asked to confirm.  Once you confirm the removal, Raccoony will be uninstalled.
+Find "Raccoony WebExtension" entry in the list of add-ons, and click on the three-dots button at the top right of that entry, to bring up a small menu.  Choose `Remove` from that menu; you will be asked to confirm.  Once you confirm the removal, Raccoony will be uninstalled.
 
 #### For Firefox on Android:
 
-Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.
+Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the `Add-ons` item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.
 
-Find "Raccoony WebExtension" entry in the list of add-ons, and touch it.  Touch the "Uninstall" button at the bottom of the screen, and Raccoony will be uninstalled.
+Find "Raccoony WebExtension" entry in the list of add-ons, and touch it.  Touch the `Uninstall` button at the bottom of the screen, and Raccoony will be uninstalled.
 
 #### For Chrome on Linux, Windows, or Mac:
 
@@ -102,13 +102,13 @@ There are two ways to do this; either one will work.  Either way works if you ar
 
 First way:
 
-Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "More tools..." item in that menu to bring up another menu, then click on the "Extensions" item in that menu.  You will see a list of extensions that are installed in Chrome.
+Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the `More tools...` item in that menu to bring up another menu, then click on the `Extensions` item in that menu.  You will see a list of extensions that are installed in Chrome.
 
-Find the "Raccoony WebExtension" entry in the list of extensions.  Click the "Remove" button for that entry; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+Find the "Raccoony WebExtension" entry in the list of extensions.  Click the `Remove` button for that entry; you will get a pop-up that asks you to confirm the removal.  Click the `Remove` button on the pop-up and Raccoony will be uninstalled.
 
 Second way:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Remove from Chrome" button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the `Remove from Chrome` button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the `Remove` button on the pop-up and Raccoony will be uninstalled.
 
 #### For Edge on Linux, Windows, or Mac:
 
@@ -116,13 +116,13 @@ There are two ways to do this; either one will work.  Either way works if you ar
 
 First way:
 
-Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the "Extensions" item in that menu.  You will see a list of extensions that are installed in Edge.
+Click the three-dots button at the top right of the browser window; this will open up a menu.  Click on the `Extensions` item in that menu.  You will see a list of extensions that are installed in Edge.
 
-Find the "Raccoony WebExtension" entry in the list of extensions.  Click the "Remove" link in that entry; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+Find the "Raccoony WebExtension" entry in the list of extensions.  Click the `Remove` link in that entry; you will get a pop-up that asks you to confirm the removal.  Click the `Remove` button on the pop-up and Raccoony will be uninstalled.
 
 Second way:
 
-Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the "Remove from Chrome" button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the "Remove" button on the pop-up and Raccoony will be uninstalled.
+Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  Click the `Remove from Chrome` button at the top of that page; you will get a pop-up that asks you to confirm the removal.  Click the `Remove` button on the pop-up and Raccoony will be uninstalled.
 
 ## First steps after installation
 
@@ -138,9 +138,9 @@ Mouse over or touch his head, and he will offer a menu with two buttons:
 
 ![Raccoony icon on a gallery page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-open-all.png)
 
-Go ahead and click or touch the "open all in tabs" button, and see what happens!
+Go ahead and click or touch the `Open all in tabs` button, and see what happens!
 
-> Note: On some sites, the gallery pages can be quite large - dozens of images - so using "open all in tabs" may cause dozens of new tabs to be created and loaded.  You may want to make sure that you are on your preferred data connection (WiFi, cellular data, or wired) before using the "open all in tabs" button.
+> Note: On some sites, the gallery pages can be quite large - dozens of images - so using `Open all in tabs` may cause dozens of new tabs to be created and loaded.  You may want to make sure that you are on your preferred data connection (WiFi, cellular data, or wired) before using the `Open all in tabs` button.
 
 You should see some new tabs opening in your browser, at 1-second intervals.  Each tab will load the page for one individual artwork from the gallery.  By default, the oldest artwork will load in the first new tab, then the next newer artwork will load in the second new tab, and so on.
 
@@ -154,25 +154,25 @@ Mouse over or touch his head, and he'll offer a slightly different menu:
 
 ![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
 
-Try clicking or touching the "Download" button.
+Try clicking or touching the `Download` button.
 
-You should see your browser's normal "downloading a file" indicator light up briefly.  The "Download" button in the Raccoony menu will change to say "Downloaded", and another button, "Open folder", will appear to the right, like this:
+You should see your browser's normal "downloading a file" indicator light up briefly.  The `Download` button in the Raccoony menu will change to say `Downloaded`, and another button, `Open folder`, will appear to the right, like this:
 
 ![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-downloaded-openfolder-fullscreen.png)
 
-Pick another new tab, and switch to it.  Mouse over or touch the raccoon-head icon on that page, and then try clicking or touching the "Fullscreen" button:
+Pick another new tab, and switch to it.  Mouse over or touch the raccoon-head icon on that page, and then try clicking or touching the `Fullscreen` button:
 
 ![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
 
 You should see the artwork on that page displayed full-screen.  The top of the page will have a banner with the title of the artwork, zoom-in and zoom-out buttons, and an `X` to exit full-screen.  If you have a mouse, the scroll wheel will also zoom in and zoom out, and double-clicking on the image will toggle between a zoomed-in view and the standard fullscreen view.
 
-When in fullscreen mode, the "Fullscreen" button will also change to "Exit fullscreen", like this:
+When in fullscreen mode, the `Fullscreen` button will also change to `Exit fullscreen`, like this:
 
 ![Raccoony icon on a submission page with exit fullscreen button](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-exitfull.png)
 
 (Fullscreen works with most regular images, but it won't do anything for music.  It may or may not show you the full-screen version of a video or animation.)
 
-Once you have clicked the "Download" button, then on Linux, Windows, and Mac, the "Open folder" button will open up your OS's file manager to the directory where Raccoony saved the artwork.  On Android, the "Open folder" button *may* open a file manager app, if you have one installed, or it may not do anything useful.
+Once you have clicked the `Download` button, then on Linux, Windows, and Mac, the `Open folder` button will open up your OS's file manager to the directory where Raccoony saved the artwork.  On Android, the `Open folder` button *may* open a file manager app, if you have one installed, or it may not do anything useful.
 
 ## Where Raccoony saves downloaded files
 
@@ -220,11 +220,11 @@ Raccoony provides five keyboard shortcuts for the most common operations.
 
 |Key|Description|Notes|
 |---|---|---|
-|**t**|Open each artwork shown on this page in a new tab|Same as the "Open all in tabs" button.|
-|**d**|Download the artwork shown on this page (but *only if* it hasn't already been downloaded)|Same as the "Download" button.|
+|**t**|Open each artwork shown on this page in a new tab|Same as the `Open all in tabs` button.|
+|**d**|Download the artwork shown on this page (but *only if* it hasn't already been downloaded)|Same as the `Download` button.|
 |**D**|Download the artwork shown on this page (*even if* it has already been downloaded)|Forces re-download; see below.|
-|**f**|Open the OS file manager to the directory where Raccoony downloaded the artwork|Same as the "Open folder" button.|
-|**o**|Shows the current artwork full-screen, if possible|Same as the "Fullscreen" button.|
+|**f**|Open the OS file manager to the directory where Raccoony downloaded the artwork|Same as the `Open folder` button.|
+|**o**|Shows the current artwork full-screen, if possible|Same as the `Fullscreen` button.|
 
 **D** forces Raccoony to re-download the artwork, even if he thinks he has already downloaded it.
 
@@ -244,7 +244,7 @@ Some art sites give artists the option to host music or video directly on the ar
 
 ## Changing how Raccoony opens new tabs
 
-When you click or touch the "Open all in tabs" button, Raccoony opens the first new tab right away, and starts loading the artwork into that new tab.  He then waits one second before opening and loading the second tab, one second before opening and loading the third tab, and so on.
+When you click or touch the `Open all in tabs` button, Raccoony opens the first new tab right away, and starts loading the artwork into that new tab.  He then waits one second before opening and loading the second tab, one second before opening and loading the third tab, and so on.
 
 You can change this behavior in two ways:
 
@@ -298,7 +298,7 @@ Find the `Delay between tab loads` setting, and clear the `Global?` checkbox if 
 
 Even if you set this setting to zero, Raccoony will use a minimum delay of 1 second.  This is to keep you from spamming the art sites with requests. Short request intervals are against the Acceptable Use Policy of some art sites.  Also, some art sites use services (like Cloudflare) to prevent denial-of-service attacks, and allowing Raccoony to request a few dozen pieces of art, all at the same time, would cause the service to deny you access to the entire art site for a while.
 
-Remember that Raccoony will wait for this amount of time before it opens the *first* new tab.  If you set this to a large number - say, several seconds or more - nothing noticeable will happen right away when you click or touch the "Open all in tabs" button.  If you keep waiting, you will see the first new tab open, *after* the specified delay.
+Remember that Raccoony will always open the first tab right away, but will wait for this amount of time before it opens the *second* new tab.  If you set this to a large number - say, several seconds or more - nothing noticeable will happen right away after the first new tab opens.  If you keep waiting, you will see the second new tab open, *after* the specified delay.
 
 ## Downloading from any site with the context menu
 
@@ -310,7 +310,7 @@ You can button-2 click on any image, audio, or video file, and if the `Download 
 
 ### Sites that Raccoony knows about
 
-Raccoony will get the artist name, submission ID, original filename, etc, from the site, and name the file just as he would if you had clicked or touched the "Download" button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
+Raccoony will get the artist name, submission ID, original filename, etc, from the site, and name the file just as he would if you had clicked or touched the `Download` button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 
 ### Sites that Raccoony doesn't know about
 
@@ -449,7 +449,7 @@ If you want to change a setting for only the art site you are currently viewing,
 
 If you decide that you don't want a special setting anymore for the art site you are currently viewing, you can check the `Global?` check box, and Raccoony will use the global setting again.
 
-**You must click or touch the `Save changes` button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to save the changes you made, you can click or touch the "Cancel" button instead.
+**You must click or touch the `Save changes` button at the bottom of the menu to make any changes you made take effect.**  If you decide you don't want to save the changes you made, you can click or touch the `Cancel` button instead.
 
 (One setting, `Tab loading order`, appears in the local settings menu for each art site, but can only be set globally.  See 
 [Tab loading order](#tab-loading-order-global-only), below.)
@@ -470,7 +470,7 @@ From that menu, click or touch the "gear" button at the right.  You will see a s
 
 ![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-gear-menu.png)
 
-Click the "Global settings" button at the bottom of that menu.  You will get a new tab in your browser with the global settings:
+Click the `Global settings` button at the bottom of that menu.  You will get a new tab in your browser with the global settings:
 
 ![Raccoony global settings menu](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/global-settings.png)
 
@@ -480,13 +480,13 @@ You can also access the global settings through your browser's add-ons menu.  Th
 
 #### Firefox on Linux, Windows, Mac and Android:
 
-Click on or touch the three-lines or three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and click on or touch it, to bring up the Firefox Add-ons Manager in a new tab.
+Click on or touch the three-lines or three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the `Add-ons` item in that menu, and click on or touch it, to bring up the Firefox Add-ons Manager in a new tab.
 
-Find "Raccoony WebExtension" entry in the list of extensions, and click on or touch it.  Click on or touch the "Preferences" link just under the title, to access the global settings.
+Find "Raccoony WebExtension" entry in the list of extensions, and click on or touch it.  Click on or touch the `Preferences` link just under the title, to access the global settings.
 
 #### Chrome on Linux, Windows, and Mac:
 
-Click on the "puzzle piece" icon at the top right of the browser window; this will show a list of extensions you have installed.  Find "Raccoony WebExtension" in that list, and then click on the three-dots icon to the right of "Raccoony WebExtension"; this will give you a small additional menu.  From that menu, select "Options" to access the global settings.
+Click on the "puzzle piece" icon at the top right of the browser window; this will show a list of extensions you have installed.  Find "Raccoony WebExtension" in that list, and then click on the three-dots icon to the right of "Raccoony WebExtension"; this will give you a small additional menu.  From that menu, select `Options` to access the global settings.
 
 ## Changing the other settings
 
@@ -500,7 +500,7 @@ Even if the hotkeys are turned off, you can always access Raccoony through the r
 
 ### Auto fullscreen enabled
 
-If this is on, Raccoony will always show the full-screen version of an artwork as soon as you open the page for it.  This happens whether you open the page with Raccoony's "open all in tabs" function, or open the page yourself by clicking on a link.  It is equal to using the "Fullscreen" button yourself on each artwork.
+If this is on, Raccoony will always show the full-screen version of an artwork as soon as you open the page for it.  This happens whether you open the page with Raccoony's `Open all in tabs` button, or open the page yourself by clicking on a link.  It is equal to using the `Fullscreen` button yourself on each artwork.
 
 Raccoony can almost always show a regular image in full-screen.  Some other artwork types, like music, don't have a full-screen version; you will just see the normal submission page.  Full-screen may or may not work for a video or animation.
 
@@ -516,7 +516,7 @@ See [Changing how Raccoony opens new tabs](#changing-how-raccoony-opens-new-tabs
 
 This setting will appear in the local settings for each art site Raccoony supports, but you can't change it from there.  You can only change it from the global settings menu - see [Global settings](#global-settings), above.
 
-By default, this is set to `Date or submission ID`.  When you use the "open all in tabs" function, Raccoony normally loads the "oldest" artwork on the page first.  Raccoony determines "oldest" by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the `Reversed` box.
+By default, this is set to `Date or submission ID`.  When you use the `Open all in tabs` button, Raccoony normally loads the "oldest" artwork on the page first.  Raccoony determines "oldest" by the submission ID for that artwork on the art site (lower numbers are older).  If you want Raccoony to load the "newest" artwork first, check the `Reversed` box.
 
 If you don't want Raccoony to sort the artworks by time at all, change the drop box to `Order on page`.  Then, Raccoony will load artworks in exactly the order they show on the gallery page - usually the top left artwork will get loaded first.  You can also check the `Reversed` box to get artworks loaded in exactly the reverse order that they show on the gallery page - usually the bottom right artwork will get loaded first.
 
@@ -546,7 +546,7 @@ The text file includes things like the title, description, author (if known), ta
 
 ### Automatically download opened submissions
 
-If this is on, Raccoony will always download an artwork as soon as you open the page for it.  This happens whether you open the page with Raccoony's "open all in tabs" function, or open the page yourself by clicking on a link.  It is equal to using the "Download" button yourself on each artwork.
+If this is on, Raccoony will always download an artwork as soon as you open the page for it.  This happens whether you open the page with Raccoony's `Open all in tabs` button, or open the page yourself by clicking on a link.  It is equal to using the `Download` button yourself on each artwork.
 
 ### Advanced settings (only from the global settings menu)
 
@@ -580,14 +580,14 @@ Raccoony has to request certain permissions from your browser in order to work. 
 
 |Permission|Why Raccoony asks for it|
 |---|---|
-|Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu "Download with Raccoony" to work.)|
+|Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
 |Download files and read and modify the browser's download history|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
 
 #### Chrome
 
 |Permission|Why Raccoony asks for it|
 |---|---|
-|Read and change all your data on the websites you visit|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu "Download with Raccoony" to work.)|
+|Read and change all your data on the websites you visit|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
 |Manage your downloads|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
 
 ## Data protection
