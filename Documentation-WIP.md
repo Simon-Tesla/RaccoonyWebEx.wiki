@@ -74,11 +74,11 @@ Click the gear icon at the top right of the Add-ons Manager, and select "Check f
 
 #### For Firefox on Android:
 
-Touch the three-dots button at the top right of the browser window; this will open a menu on the right side of your browser.  Go down to the "Add-ons" item in that menu, and touch it, to bring up the "Your Add-ons" page in a new tab.  FIXME, what to do next.
+If a new version of Raccoony is available, it will automatically be downloaded and installed whenever Firefox updates your extensions.  By default, Firefox checks for new versions of extensions once every 24 hours, so it may take a day or so for Firefox to install the new version of Raccoony.
 
 #### For Chrome on Linux, Windows, or Mac:
 
-If a new version of Raccoony is available, it will automatically update (FIXME: when you ask Chrome to update your plugins|whenever Chrome wants).  (FIXME: directions for doing an update on Chrome if required.  On chrome://extensions , the "developer mode" switch at the top right gives you an "update" button in a toolbar at the top; the fact that it's hidden by default makes me think it automatically updates.)
+If a new version of Raccoony is available, it will automatically be downloaded and installed whenever Chrome updates your extensions.  Google (Chrome's developer) says that Chrome checks for new versions of exensions "every few hours", so it may take at least that long for Chrome to install the new version of Raccoony.
 
 ## How to uninstall Raccoony
 
@@ -583,6 +583,36 @@ If you use Firefox, Mozilla (Firefox's developer) may collect data about what ex
 If you use Chrome, ~~Sundar Pichai already has your complete DNA sequence on file.  :D~~ Google (Chrome's developer) may collect data about what extensions you have installed, including Raccoony.
 
 Raccoony is developed in the United States.
+
+___
+
+There are a number of variables you can use in the `Download path` and `Right-click menu download path` settings.  Some of them always work for every site, and some of them only work if Raccoony knows about the site.
+
+These variables always work for every site:
+
+|Variable|Description|
+|---|---|
+|{currentDate}|The current date as a JavaScript object|
+|{currentTimestamp}|The current date and time as a UNIX timestamp (seconds since 1970-01-01)|
+|{domain}|The domain name, e.g. 'example.com'|
+|{extension}|The file extension (e.g. jpg, png)|
+|{isoDate}|The current date in YYYY-MM-DD format (e.g. 2021-02-24)|
+|{isoTime}|The current time in 24-hour HHMMSS format (e.g. 173842 for 5:38:42 PM)|
+|{siteFilename}|The original filename if available (may or may not include extension), or {filenameExt} if not|
+|{siteFilenameExt}|The original filename, always including extension, if available, or {filenameExt} if not|
+|{siteName}|The name of the website the submission is from|
+|{type}|The type of file as determined by your browser - can be one of 'image', 'text', 'flash', 'video', 'audio' or 'unknown'|
+
+These variables only work if Raccoony knows about the site.  The sites Raccoony knows about are
+
+
+Some tags only work if Raccoony has a plugin for that site:
+    ["author", "the author/creator/artist of the submission"],
+    ["filename", "the filename (without extension) of the submission; may be generated"],
+    ["filenameExt", "the filename (including extension) of the submission; may be generated"],
+    ["title", "the title of the submission, if available"],
+    ["submissionId", "the ID of the submission; site-dependent"],
+
 
 ___
 
