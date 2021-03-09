@@ -1,8 +1,8 @@
 # This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of early March 2021.
 
-## What Raccoony is and what it does
+## What Raccoony is and what he does
 
-Raccoony is a browser plugin for Firefox and Chrome.  It makes using certain art sites a little easier, by providing a way to easily open many submissions in new browser tabs, and a way to download artwork (images, music, stories, animations, etc) with consistent filenames in a consistent directory structure.
+Raccoony is a browser plugin for Firefox and Chrome.  He makes using certain art sites a little easier, by providing a way to easily open many submissions in new browser tabs, and a way to download artwork (images, music, stories, animations, etc) with consistent filenames in a consistent directory structure.
 
 "Open all in tabs" can be useful when you are looking at the "new art by artists you watch" page, or a particular artist's gallery page, or your own "favorites" page on an art site.  Many art sites don't have an easy way to navigate back and forth between the individual submissions on these types of pages; Raccoony lets you open each of the submissions on its own page with a single click.
 
@@ -82,7 +82,7 @@ If a new version of Raccoony is available, it will automatically be downloaded a
 
 ## How to uninstall Raccoony
 
-If you decide Raccoony isn't for you, you can uninstall it in the same way you would uninstall any other browser plugin.
+If you decide Raccoony isn't for you, you can uninstall him in the same way you would uninstall any other browser plugin.
 
 #### For Firefox on Linux, Windows, or Mac:
 
@@ -164,7 +164,9 @@ Pick another new tab, and switch to it.  Mouse over or touch the raccoon-head ic
 
 ![Raccoony icon on a submission page with menu buttons](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-fullscreen.png)
 
-You should see the artwork on that page displayed full-screen.  The top of the page will have a banner with the title of the artwork, zoom in and zoom out buttons, and an `X` to exit full-screen.  The "Fullscreen" button will also change to "Exit fullscreen", like this:
+You should see the artwork on that page displayed full-screen.  The top of the page will have a banner with the title of the artwork, zoom-in and zoom-out buttons, and an `X` to exit full-screen.  If you have a mouse, the scroll wheel will also zoom in and zoom out, and double-clicking on the image will toggle between a zoomed-in view and the standard fullscreen view.
+
+When in fullscreen mode, the "Fullscreen" button will also change to "Exit fullscreen", like this:
 
 ![Raccoony icon on a submission page with exit fullscreen button](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-download-exitfull.png)
 
@@ -181,13 +183,13 @@ Raccoony will save the artwork you have downloaded in a subdirectory of your bro
 - Mac: `/Users/yourusername/Downloads`
 - Android: Varies, but usually something like `Internal storage/Download` or `/storage/emulated/0/Download`
 
-> Note: Because of restrictions imposed by Firefox and Chrome, Raccoony cannot save files anywhere outside of the browser's Downloads directory.  You can adjust *where* in the Downloads directory Raccoony saves files (see [Changing where Raccoony saves files, and how it names them](#changing-where-raccoony-saves-files-and-how-it-names-them), later), but it always has to save them somewhere in the Downloads directory.
+> Note: Because of restrictions imposed by Firefox and Chrome, Raccoony cannot save files anywhere outside of the browser's Downloads directory.  You can adjust *where* in the Downloads directory Raccoony saves files (see [Changing where Raccoony saves files, and how he names them](#changing-where-raccoony-saves-files-and-how-he-names-them), later), but he always has to save them somewhere in the Downloads directory.
 
-By default, Raccoony creates a directory in your Downloads directory called `raccoony`.  It then creates directories from there for each supported site that you visit; you might see `Downloads/raccoony/furaffinity` and `Downloads/raccoony/weasyl` if you use those two sites.
+By default, Raccoony creates a directory in your Downloads directory called `raccoony`.  He then creates directories from there for each supported site that you visit; you might see `Downloads/raccoony/furaffinity` and `Downloads/raccoony/weasyl` if you use those two sites.
 
 In the directory for each site, Raccoony creates more directories for each artist that you've downloaded artwork from.  For example, `Downloads/raccoony/furaffinity/timothyfrisby`.  The directory for each artist will contain the individual artworks you have downloaded from them - the JPEG, PNG, GIF, mp3, or other type of file.
 
-For example, downloading a file from TimothyFrisby on FurAffinity might get you filenames like this on various operating systems:
+For example, downloading an artwork from TimothyFrisby on FurAffinity might get you filenames like this on various operating systems:
 
 - Linux: `/home/yourusername/Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 - Windows: `C:\Users\yourusername\Downloads\raccoony\furaffinity\timothyfrisby\40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
@@ -198,17 +200,17 @@ The first part of the filename will be the "submission ID" that the art site use
 
 The middle part of the filename usually depends on what the artist named the file before they uploaded it.  Sometimes this will be the title of the artwork; sometimes it will be something like `commission-for-cool-critter`; sometimes it will be just random numbers.  In the example, this is `_simontesla_nov2020_sketch`.
 
-The last part of the filename will be `_by_artistname`.  In the example, this is `_by_timothyfrisby`.  Raccoony considers the "artist" to be whoever posted it to the art site; it doesn't know if (say) an image was drawn by the person who posted it, or drawn by someone else as a commission or gift.
+The last part of the filename will be `_by_artistname`.  In the example, this is `_by_timothyfrisby`.  Raccoony considers the "artist" to be whoever posted it to the art site; he doesn't know if (say) an image was drawn by the person who posted it, or drawn by someone else as a commission or gift.
 
 The filename extension indicates what type of file it is: JPEG, PNG, GIF, mp3, and so on.
 
-Raccoony does things slightly differently for a few of the art sites it supports.
+Raccoony does things slightly differently for a few of the art sites he supports.
 
-> On e621, the filename on the site is known always to be random numbers, so Raccoony instead uses the first few tags on e621 as the middle part of the filename.  Also, on e621, it's possible for the artist to be listed as "unknown" on the site.  In that case, the file will be in a directory called `unknown_artist`, and Raccoony will set the last part of the filename to `_by_unknown_artist`.
+On e621, the filename on the site is known always to be random numbers, so Raccoony instead uses the first few tags on e621 as the middle part of the filename.  Also, it's possible for the artist to be listed as "unknown" on e621.  In that case, the file will be saved in a directory called `unknown_artist`, and Raccoony will set the last part of the filename to `_by_unknown_artist`.
 
-> On Shorpy.com, nearly all of the photos are posted by one of the site owners, so Raccoony just uses "Shorpy" as the artist; all files downloaded from there will be in a directory called `Shorpy`, and Raccoony will set the last part of the filename to `_by_Shorpy`.
+On Shorpy.com, nearly all of the photos are posted by one of the site owners, so Raccoony just uses "Shorpy" as the artist; all files downloaded from there will be in a directory called `Shorpy`, and Raccoony will set the last part of the filename to `_by_Shorpy`.
 
-FIXME: are there any other per-site special cases worth mentioning?
+On Tumblr, it isn't possible to set the title of an artwork, so the title will always be blank.
 
 > Note: Raccoony does not merge or de-duplicate files across sites.  In other words, if you follow the same artist on two different sites, and download the same artwork of theirs from both sites, you'll have two copies of that artwork on your disk - one in the directory for one site, and one in the directory for the other.
 
@@ -308,15 +310,15 @@ You can button-2 click on any image, audio, or video file, and if the `Download 
 
 ### Sites that Raccoony knows about
 
-Raccoony will get the artist name, submission ID, original filename, etc, from the site, and name the file just as it would if you had clicked or touched the "Download" button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
+Raccoony will get the artist name, submission ID, original filename, etc, from the site, and name the file just as he would if you had clicked or touched the "Download" button from the raccoon-head menu.  For example, if you downloaded a file from TimothyFrisby on FurAffinity, it might be saved as `Downloads/raccoony/furaffinity/timothyfrisby/40268215_simontesla_nov2020_sketch_by_timothyfrisby.jpg`
 
 ### Sites that Raccoony doesn't know about
 
-Raccoony will create a directory based on the site name.  It will also get the current date and time on your machine, and add that to the front of the filename downloaded from the site.  For example, if you downloaded a file named `trashpanda.jpg` from `example.com`, it might be saved as `Downloads/raccoony/example.com/2021-02-24t113842_trashpanda.jpg`.  The time stamp is in YYYY-MM-DDtHHMMSS format.
+Raccoony will create a directory based on the site name.  He will also get the current date and time on your machine, and add that to the front of the filename downloaded from the site.  For example, if you downloaded a file named `trashpanda.jpg` from `example.com`, it might be saved as `Downloads/raccoony/example.com/2021-02-24t113842_trashpanda.jpg`.  The time stamp is in YYYY-MM-DDtHHMMSS format.
 
-## Changing where Raccoony saves files, and how it names them
+## Changing where Raccoony saves files, and how he names them
 
-It is possible to change where in your Downloads directory Raccoony saves files, and change what it names the saved file.
+It is possible to change where in your Downloads directory Raccoony saves files, and change what he names the saved file.
 
 > Note: Because of restrictions imposed by Firefox and Chrome, Raccoony cannot save files anywhere outside of the Downloads directory.
 
@@ -338,7 +340,7 @@ Find the `Download path` item and clear the `Global?` checkbox if it is checked.
 
 `raccoony/{siteName}/{author}/{submissionId}_{filename}_by_{author}.{extension}`
 
-With this setting, Raccoony will create a directory in your Downloads directory named `raccoony`.  It will then create a subdirectory from there for each site you download artwork from.  For each site, it will create another subdirectory for each artist on that site that you have downloaded artwork from.  With this setting, after you use Raccoony on various sites, you might have the following in your Downloads directory:
+With this setting, Raccoony will create a directory in your Downloads directory named `raccoony`.  He will then create a subdirectory from there for each site you download artwork from.  For each site, he will create another subdirectory for each artist on that site that you have downloaded artwork from.  With this setting, after you use Raccoony on various sites, you might have the following in your Downloads directory:
 
 `Downloads/raccoony/furaffinity`
 
@@ -386,11 +388,40 @@ which gives you a filename like:
 
 `timothyfrisby_simontesla_nov2020_sketch.jpg`
 
-> Note: This particular example depends on the artist always using a unique file name for every artwork they upload.  If the artist doesn't do this, it's *possible* that downloading a newer artwork will overwrite an older one that you already downloaded.  To avoid this, put the submission ID or the date and time the file was downloaded in this setting.
+> Note: This particular example depends on each artist always using a unique file name for every artwork they upload.  If an artist doesn't do this, it's *possible* that downloading a newer artwork will overwrite an older one that you already downloaded.  To avoid this, put the submission ID or the date and time the file was downloaded in this setting.
 
-There are several expressions you can use in this setting.  You can include the date and time the file was downloaded in the filename, the title the artist gave it (if available), the broad type of file Raccoony thinks it is (like image, text, video, etc), and other things.  Click or touch the `Show help` button underneath the setting for a list.
+There are several expressions you can use in this setting.  You can include the date and time the file was downloaded in the filename, the title the artist gave it (if available), the broad type of file Raccoony thinks it is (like image, text, video, etc), and other things.  See [Variables you can use to control where Raccoony saves files](#variables-you-can-use-to-control-where-raccoony-saves-files), below.
 
 > *Important:*  It is probably a good idea to always have `{extension}`, `{filenameExt}`, or `{siteFilenameExt}` as the last element in this setting.  This way, the filename will have an extension that reflects what type of file it is, like .jpg, .png, .mp3, .pdf, and so on.  Many operating systems depend on the file extension to decide how to open, play, or otherwise use the file.  If the setting you use discards this information, then you will probably find it more difficult to open the saved files later.
+
+## Variables you can use to control where Raccoony saves files
+
+There are a number of variables you can use in the `Download path` and `Right-click menu download path` settings.  Some of them always work for every site, and some of them only work if Raccoony knows about the site.
+
+These variables always work for every site:
+
+|Variable|Description|
+|---|---|
+|`{currentDate}`|The current date as a JavaScript object|
+|`{currentTimestamp}`|The current date and time as a UNIX timestamp (seconds since 1970-01-01)|
+|`{domain}`|The domain name, e.g. 'example.com'|
+|`{extension}`|The file extension (e.g. jpg, png)|
+|`{isoDate}`|The current date in YYYY-MM-DD format (e.g. 2021-02-24)|
+|`{isoTime}`|The current time in 24-hour HHMMSS format (e.g. 173842 for 5:38:42 PM)|
+|`{siteFilename}`|The original filename if available (may or may not include extension), or {filenameExt} if not available|
+|`{siteFilenameExt}`|The original filename, always including extension, if available, or {filenameExt} if not available|
+|`{siteName}`|The name of the website the submission is from|
+|`{type}`|The type of file as determined by your browser - can be one of 'image', 'text', 'flash', 'video', 'audio' or 'unknown'|
+
+For the sites that Raccoony knows about, which include deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl, these variables will also work:
+
+|Variable|Description|
+|---|---|
+|`{author}`|the author/creator/artist of the submission|
+|`{filename}`|the filename (without extension) of the submission; may be generated|
+|`{filenameExt}`|the filename (including extension) of the submission; may be generated|
+|`{submissionId}`|the ID of the submission; site-dependent|
+|`{title}`|the title of the submission, if available|
 
 ## Local and global settings
 
@@ -497,13 +528,13 @@ See [Changing how Raccoony opens new tabs](#changing-how-raccoony-opens-new-tabs
 
 ### Download path
 
-See [Changing where Raccoony saves files, and how it names them](#changing-where-raccoony-saves-files-and-how-it-names-them), above.
+See [Changing where Raccoony saves files, and how he names them](#changing-where-raccoony-saves-files-and-how-he-names-them), above.
 
 ### Right-click menu download path
 
 This is similar to `Download path`, but it only applies when you download a file from the button-2 click menu, from a site that Raccoony doesn't otherwise know about.  By default, Raccoony saves the file in a directory named for that site, with the current time on your machine prepended to the file name.  
 
-There are several expressions you can use in this setting.  Click or touch the `Show help` button underneath the setting for a list.  (FIXME: is this next bit true?) Note that as of version 1.2.4, not all of the expressions listed here will work; Raccoony might not know what the submission ID is, or who the author is, when you download a file from the button-2 click menu.
+There are several expressions you can use in this setting.  Click or touch the `Show help` button underneath the setting for a list. Not all of the expressions listed in `Show help` will work on every site; see [Variables you can use to control where Raccoony saves files](#variables-you-can-use-to-control-where-raccoony-saves-files) for more.
 
 If Raccoony knows about a site, and you download a file from the button-2 click menu, it will use the format for that site in `Download path`.
 
@@ -521,13 +552,13 @@ If this is on, Raccoony will always download an artwork as soon as you open the 
 
 You can clear the `Show Raccoony in right-click menu` check box if you don't want the `Download with Raccoony` option to appear in the button-2 click menu in your browser.  This is only useful on Linux, Windows, and Mac, because there is no button-2 click menu on Android.
 
-The `Export settings` button writes all of Raccoony's current settings to a JSON file.
+The `Export settings` button writes all of Raccoony's current settings to a text file, in JSON format.
 
-The `Import settings` button reads all of Raccoony's settings from a JSON file.  The file should have been previously produced by the `Export settings` button in Raccoony.
+The `Import settings` button reads all of Raccoony's settings from a text file in JSON format.  The text file should have been previously produced by the `Export settings` button in Raccoony.
 
-The export/import feature might be useful if you have configured Raccoony the way you like on one machine, and you want to apply all of those same settings on another machine.  Click or touch `Export settings`, save the file, copy that file to your other machine, and then use `Import settings` in Raccoony on the other machine.
+The export/import feature might be useful if you have configured Raccoony the way you like on one machine, and you want to apply all of those same settings on another machine.  On the machine that is set up how you like, click or touch `Export settings`, save the text file, copy that text file to your other machine, and then use `Import settings` in Raccoony on the other machine.
 
-The `Reset settings` button allows you to reset some or all of Raccoony's settings to the default settings it starts out with.
+The `Reset settings` button allows you to reset some or all of Raccoony's settings to the default settings he starts out with.
 
 > Note: Resetting settings cannot be undone!
 
@@ -570,7 +601,7 @@ Raccoony uses the "local storage" feature of Firefox or Chrome to remember the s
 
 If you use Raccoony to open multiple artworks, each one you open will appear in the "History" log in Firefox or Chrome.  (The same thing happens when you manually click on a link to an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
 
-If you use Raccoony to download artwork, it will create entries in the "Downloads" log of Firefox or Chrome.  (The same thing happens when you manually download artwork from an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
+If you use Raccoony to download artwork, he will create entries in the "Downloads" log of Firefox or Chrome.  (The same thing happens when you manually download artwork from an art site.)  These entries can be cleared using the standard tools built in to Firefox and Chrome.
 
 Raccoony does not filter or block any artwork you may attempt to download.  It is your responsibility to determine if the artwork you download conforms with the laws of your country.
 
@@ -583,51 +614,8 @@ If you use Firefox, Mozilla (Firefox's developer) may collect data about what ex
 If you use Chrome, ~~Sundar Pichai already has your complete DNA sequence on file.  :D~~ Google (Chrome's developer) may collect data about what extensions you have installed, including Raccoony.
 
 Raccoony is developed in the United States.
-
-___
-
-There are a number of variables you can use in the `Download path` and `Right-click menu download path` settings.  Some of them always work for every site, and some of them only work if Raccoony knows about the site.
-
-These variables always work for every site:
-
-|Variable|Description|
-|---|---|
-|{currentDate}|The current date as a JavaScript object|
-|{currentTimestamp}|The current date and time as a UNIX timestamp (seconds since 1970-01-01)|
-|{domain}|The domain name, e.g. 'example.com'|
-|{extension}|The file extension (e.g. jpg, png)|
-|{isoDate}|The current date in YYYY-MM-DD format (e.g. 2021-02-24)|
-|{isoTime}|The current time in 24-hour HHMMSS format (e.g. 173842 for 5:38:42 PM)|
-|{siteFilename}|The original filename if available (may or may not include extension), or {filenameExt} if not|
-|{siteFilenameExt}|The original filename, always including extension, if available, or {filenameExt} if not|
-|{siteName}|The name of the website the submission is from|
-|{type}|The type of file as determined by your browser - can be one of 'image', 'text', 'flash', 'video', 'audio' or 'unknown'|
-
-These variables only work if Raccoony knows about the site.  The sites Raccoony knows about are
-
-
-Some tags only work if Raccoony has a plugin for that site:
-    ["author", "the author/creator/artist of the submission"],
-    ["filename", "the filename (without extension) of the submission; may be generated"],
-    ["filenameExt", "the filename (including extension) of the submission; may be generated"],
-    ["title", "the title of the submission, if available"],
-    ["submissionId", "the ID of the submission; site-dependent"],
-
-
 ___
 
 TODO:
 
-Content:
-
-It might be useful to list all of the available variables you can use in a filename template, along with what they do, and possibly a list of which sites support which variables (I believe there are a few that aren't supported by all sites).  Plus, what variables the right-click download supplies.
-
-The full-screen overlay does have a few interesting features, like scroll-to-zoom, double-click to zoom, in addition to the zoom +/- and close buttons. A brief mention of those might be nice.  (This is partly there, in the description of the Fullscreen button near the beginning, but it doesn't discuss all of these features.)
-
-Make and add any remaining screenshots needed.
-
-General style:
-
-Try to be more consistent with "artwork" and "file"
-
-Decide whether to consistently anthropomorphize Raccoony or not.
+Clear remaining FIXMEs.
