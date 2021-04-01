@@ -1,4 +1,44 @@
-# This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of early March 2021.
+# This documentation is a work-in-progress and still contains **errors and inaccuracies**.  Editing is ongoing as of early April 2021.
+
+This manual describes the current version of Raccoony, which is 1.2.4 as of March 2021.
+
+## Table of Contents
+
+[What Raccoony is and what he does](#what-raccoony-is-and-what-he-does)
+
+[What Raccoony doesn't do](#what-raccoony-doesnt-do)
+
+[How to install Raccoony](#how-to-install-raccoony)
+
+[Browser permissions](#browser-permissions)
+
+[How to update Raccoony](#how-to-update-raccoony)
+
+[How to uninstall Raccoony](#How-to-uninstall-raccoony)
+
+[First steps after installation](#first-steps-after-installation)
+
+[More details on `Open all in tabs`](#more-details-on-open-all-in-tabs)
+
+[Where Raccoony saves downloaded files](#where-raccoony-saves-downloaded-files)
+
+[Keyboard shortcuts](#keyboard-shortcuts)
+
+[Raccoony and Flash, music, and video artwork](#raccoony-and-flash-music-and-video-artwork)
+
+[Changing how Raccoony opens new tabs](#changing-how-raccoony-opens-new-tabs)
+
+[Downloading from any site with the context menu](#downloading-from-any-site-with-the-context-menu)
+
+[Changing where Raccoony saves files, and how he names them](#changing-where-raccoony-saves-files-and-how-he-names-them)
+
+[Variables you can use to control where Raccoony saves files](#variables-you-can-use-to-control-where-raccoony-saves-files)
+
+[Local and global settings](#local-and-global-settings)
+
+[What each setting does](#what-each-setting-does)
+
+[Data protection](#data-protection)
 
 ## What Raccoony is and what he does
 
@@ -12,7 +52,7 @@ Downloading can be useful when you see something you'd like to save for later.  
 
 Raccoony currently supports deviantArt, e621, Eka's Portal, FurAffinity, Furry Network, HicceArs, InkBunny, Patreon, Shorpy.com, SoFurry, and Weasyl.
 
-This manual describes the current version of Raccoony, which is 1.2.4 as of January 2021.
+This manual describes the current version of Raccoony, which is 1.2.4 as of March 2021.
 
 ## What Raccoony doesn't do
 
@@ -59,6 +99,24 @@ Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/websto
 Visit [Raccoony's page on the Chrome Web Store](https://chrome.google.com/webstore/detail/raccoony-webextension/ejcbnfgeiphhnkmpjggnkkhnbefihelh).  If you haven't installed anything from the Chrome Web Store on Edge yet, Edge will display a bar at the top of the screen with an `Allow extensions from other stores` button.  Click that button, then click the `Add to Chrome` button at the top of Raccoony's page.  Edge will ask you to confirm that you want to install Raccoony; click the `Add extension` button.
 
 The developer makes no promises about supporting Raccoony on Edge.  If you have trouble using Raccoony on Edge, try using Raccoony on Firefox or Chrome.
+
+## Browser permissions
+
+Raccoony has to request certain permissions from your browser in order to work.  When you install Raccoony, your browser will probably ask you to approve those permissions.
+
+#### Firefox
+
+|Permission|Why Raccoony asks for it|
+|---|---|
+|Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
+|Download files and read and modify the browser's download history|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
+
+#### Chrome
+
+|Permission|Why Raccoony asks for it|
+|---|---|
+|Read and change all your data on the websites you visit|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
+|Manage your downloads|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
 
 ## How to update Raccoony
 
@@ -144,8 +202,6 @@ Go ahead and click or touch the `Open all in tabs` button, and see what happens!
 
 You should see some new tabs opening in your browser, at 1-second intervals.  Each tab will load the page for one individual artwork from the gallery.  By default, the oldest artwork will load in the first new tab, then the next newer artwork will load in the second new tab, and so on.
 
-> Note: There currently isn't any way to cancel an "open all in tabs" operation, other than by closing your browser completely.  
-
 Pick one of the new tabs that was opened, and switch to it.  You should see the same semi-transparent raccoon head at the bottom left corner of your browser window, like this:
 
 ![Raccoony icon on a submission page](https://github.com/Simon-Tesla/RaccoonyWebEx/blob/master/docs/images/head-icon-submission.png)
@@ -173,6 +229,14 @@ When in fullscreen mode, the `Fullscreen` button will also change to `Exit fulls
 (Fullscreen works with most regular images, but it won't do anything for music.  It may or may not show you the full-screen version of a video or animation.)
 
 Once you have clicked the `Download` button, then on Linux, Windows, and Mac, the `Open folder` button will open up your OS's file manager to the directory where Raccoony saved the artwork.  On Android, the `Open folder` button *may* open a file manager app, if you have one installed, or it may not do anything useful.
+
+## More details on `Open all in tabs`
+
+The moment you click or touch the `Open all in tabs` button, Raccoony makes a list of all of the artwork he can find on that page, and remembers that list.  You can navigate away from the gallery page if you like, and Raccoony will keep using that list.  In other words, you don't have to leave the gallery page open until Raccoony finishes opening the tabs for all of the artwork on it.
+
+If you visit a gallery page, click or touch `Open all in tabs`, immediately visit a second gallery page, and click or touch `Open all in tabs` again, Raccoony waits until he is done opening all the tabs for the first gallery page before starting to open tabs for the second gallery page.  In other words, the list of new tabs to open is a queue.  This helps prevent making requests too frequently to the art site.
+
+There currently isn't any way to cancel an `Open all in tabs` operation, other than by closing your browser completely.
 
 ## Where Raccoony saves downloaded files
 
@@ -488,7 +552,7 @@ Find "Raccoony WebExtension" entry in the list of extensions, and click on or to
 
 Click on the "puzzle piece" icon at the top right of the browser window; this will show a list of extensions you have installed.  Find "Raccoony WebExtension" in that list, and then click on the three-dots icon to the right of "Raccoony WebExtension"; this will give you a small additional menu.  From that menu, select `Options` to access the global settings.
 
-## Changing the other settings
+## What each setting does
 
 Raccoony has several settings that control how he behaves.  Most of them can be set either globally (for all sites) or locally (for one particular site).  There are also a few functions that are only available from the global settings menu.
 
@@ -572,25 +636,8 @@ The `Reset all settings` changes *all* of the global and local settings for Racc
 
 The `Cancel` button closes the additional menu; no settings are reset or changed.
 
-## Browser permissions
-
-Raccoony has to request certain permissions from your browser in order to work.  When you install Raccoony, your browser will probably ask you to approve those permissions.
-
-#### Firefox
-
-|Permission|Why Raccoony asks for it|
-|---|---|
-|Access your data for all websites|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
-|Download files and read and modify the browser's download history|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
-
-#### Chrome
-
-|Permission|Why Raccoony asks for it|
-|---|---|
-|Read and change all your data on the websites you visit|Needed so that Raccoony can tell when you are on a supported site.  (FIXME: true? Also needed for the context-menu `Download with Raccoony` to work.)|
-|Manage your downloads|Needed to download files, to check the download history to see if a file has already been downloaded, and to add files downloaded with Raccoony to the download history.|
-
 ## Data protection
+
 Raccoony itself does not transmit any information about your use of it, or what files you download, to any third-party computers or services.
 
 Raccoony does not identify itself to art sites; they cannot directly tell that you are using it.  They may be able to deduce that you are using it by your usage pattern.
