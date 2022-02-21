@@ -1,6 +1,6 @@
 This is a list of links to known change logs for the sites Raccoony supports.  Most sites have lists of changes that are automatically shown to users.  Some sites have a more technical change log available.  If a site is open source, a repository commit log is available.
 
-If Raccoony suddenly stops working correctly for one of the sites it supports, there might be a hint about why at one of these links.
+If Raccoony suddenly stops working correctly for one of these sites, there might be a hint about why at one of these links.  This is probably most useful for Raccoony's developers, but it may also help users who are thinking of filing a bug report on Raccoony.
 
 ## deviantArt
 
@@ -26,11 +26,15 @@ User news updates (Fender's journals) https://www.furaffinity.net/journals/fende
 
 ## FurryNetwork
 
-TBD (probably requires login)
+User news updates (among other things) https://blog.furrynetwork.com/
+
+Support forum https://support.furrynetwork.com/communities/1-feature-requests-improvements/topics
+
+The forum shows "opened" threads by default, which seems to be mostly requests and things that haven't been completed yet.  Changing it to "completed" threads shows changes that have already been made.  The last post in some of the "completed" threads has a link to the blog post announcing the change.
 
 ## HicceArs
 
-TBD
+General FAQ, limited info https://hiccears.freshdesk.com/support/home
 
 ## InkBunny
 
