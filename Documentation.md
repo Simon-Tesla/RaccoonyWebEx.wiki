@@ -1,4 +1,4 @@
-# This documentation is a work-in-progress and may contain **errors and inaccuracies**.  Editing is ongoing as of early April 2021.
+**This documentation is a work-in-progress and may contain **errors and inaccuracies**.  Editing is ongoing as of early April 2021.**
 
 This manual describes the current version of Raccoony, which is 1.2.4 as of March 2021.
 
